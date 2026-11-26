@@ -224,6 +224,9 @@ Square corners on every surface, button, cell and field the site draws (0px). Th
 ### Live Model Switcher (signature)
 A working fragment of the app's "Where you left off" briefing, set at the heart of the giant star. Choosing Gemini, GPT, Llama or Local changes only the model name and who receives shared records, with a 140ms blur crossfade; every saved record stays where it is. It is always labelled as an illustration with fictional records.
 
+### Story Band (home)
+The one chart-paper field on the home page, directly after the hero: the problem in a sentence or two, the idea in pine, then one fictional before-and-after drawn as two app fragments (night slate for "Tuesday evening" with Claude pressed, pine for "Two weeks later" with Local pressed and the same stopping point lit in sage). A pine star on a dashed line marks the gap; on phones the line turns vertical. No eyebrow label, no glow, no cream. Styles live in `assets/story.css`.
+
 ## Do's and Don'ts
 
 ### Do:

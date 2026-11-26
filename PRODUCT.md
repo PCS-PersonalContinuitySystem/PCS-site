@@ -57,7 +57,7 @@ Continuity belongs to the person, not the model. PCS keeps the saved records (co
 
 - Genuine 0.9.114 app screenshots with authored fictional data in `screenshots/pcs-*-0114.png` (conversation, library, map, materials, notebook, calendar, memory lessons, memory links). Provenance in `SCREENSHOT-MANIFEST.json`.
 - Fresh 0.9.139 Map screenshots: `screenshots/pcs-map-0139.jpg` (homepage, full screen) and `screenshots/pcs-map-focus-0139.png` (guides), made with a hand-written fictional demonstration vault and no live AI result. Provenance in `SCREENSHOT-MANIFEST.json`.
-- An interactive Continuity Map demo (`continuity-map.html`): the unmodified PCS 0.9.180 Map client in `assets/map-0180/`, answered from responses recorded with PCS 0.9.180's Map code on an invented 86-record vault (Mara's story plus a night-sky strand). Older demo files `assets/map*.js` are kept, unused.
+- An interactive Continuity Map demo (`continuity-map.html`): the unmodified PCS 0.9.180 Map client in `assets/map-0180/`, answered from responses recorded with PCS 0.9.180's Map code on an invented 86-record vault (Mara's story plus a night-sky strand).
 - Five guides: getting started, memory, local AI, data and privacy, map demo.
 - No testimonials, user counts, press, benchmarks or customer logos exist. Do not invent any.
 

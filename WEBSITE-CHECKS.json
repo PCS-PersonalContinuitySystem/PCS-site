@@ -191,7 +191,7 @@
           "name": "failure at 1366",
           "ok": true,
           "texts": [
-            "Loading the demo… | Loading the demo…",
+            "Loading the demo\u2026 | Loading the demo\u2026",
             "The demo could not load its records. Reload the page; if it still fails, the site may be missing files. | The demo could not load its records. Reload the page; if it still fails, the site may be missing files."
           ],
           "final": "The demo could not load its records. Reload the page; if it still fails, the site may be missing files. | The demo could not load its records. Reload the page; if it still fails, the site may be missing files. | hidden=false"
@@ -231,7 +231,7 @@
           "name": "loading at 1366",
           "ok": true,
           "texts": [
-            "Loading the demo… | Loading the demo…",
+            "Loading the demo\u2026 | Loading the demo\u2026",
             "[hidden] | "
           ],
           "final": " |  | hidden=true"
@@ -240,7 +240,7 @@
           "name": "loading at 375",
           "ok": true,
           "texts": [
-            "Loading the demo… | Loading the demo…",
+            "Loading the demo\u2026 | Loading the demo\u2026",
             "[hidden] | "
           ],
           "final": " |  | hidden=true"
@@ -390,5 +390,17 @@
       "Not committed, pushed or deployed; the live GitHub Pages site was not checked after upload.",
       "Website checks do not qualify PCS, providers, microphones, personal vaults or installers."
     ]
+  },
+  "update_story_20261126": {
+    "application_version": "0.9.181",
+    "prepared_utc": "2026-11-26T18:27:10.065520+00:00",
+    "baseline_commit": "6ce35e0503cdc0851b4a4aae244a06c3886645a8",
+    "publication_performed": false,
+    "status": "static and browser checks passed",
+    "scope": "Home page gains a chart-paper story band after the hero (\"The thread stays with you.\"): the problem, the idea, and one fictional before-and-after drawn as two app fragments (Claude on a Tuesday evening, Local two weeks later on the same stopping point). New stylesheet assets/story.css; DESIGN.md documents it. Publication manifest and checksums now match the tree after the 2026-11-26 clean-up. App version unchanged.",
+    "static": "All six pages parsed with a Python HTML parser: tags balanced, no duplicate ids, JSON-LD parses, 362 local references and fragment targets resolve (361 before; the new one is assets/story.css).",
+    "design_rules": "Checked against DESIGN.md: chart paper as one section field, square site surfaces, app fragments keep app radii, no eyebrow label, no glow or shadow, no cream in the band, the star as the only motif.",
+    "browser": "Served locally over http.server and opened in a Chromium-based browser pane at 1440, 1280, 900 and 390 px: no console errors, no horizontal scroll, panels stack with a vertical dashed line on phones. Reduced-motion and reveal states use the existing data-reveal rules.",
+    "limits": "Website checks do not qualify the app. The illustration uses fictional records and is labelled as such."
   }
 }

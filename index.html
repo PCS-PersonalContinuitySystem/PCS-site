@@ -21,6 +21,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PCS — Personal Continuity System","description":"A Windows app for AI conversation, editable memories and notes, with supported cloud and local models.","applicationCategory":"ProductivityApplication","operatingSystem":"Windows x64","softwareVersion":"0.9.181","url":"https://pcs-personalcontinuitysystem.github.io/PCS-site/","downloadUrl":"https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.181/PCS-0.9.181-Windows-x64.zip","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"PCS is free. Cloud provider API charges are separate."}}</script>
 <link rel="preload" href="assets/fonts/albert-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/atlas.css?v=20261118-0180">
+<link rel="stylesheet" href="assets/story.css?v=20261126-story4">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="assets/atlas.js?v=20261116-0164"></script>
 </head>
@@ -86,6 +87,50 @@
     </div>
     <figcaption data-load style="--d:560ms">Illustration with fictional records, not a live AI result. Switch the model: your saved records stay put.</figcaption>
   </figure>
+</section>
+
+<section class="story" id="story" aria-labelledby="story-title">
+  <div class="story__top">
+    <h2 id="story-title" class="story__title" data-reveal>The thread stays with you.</h2>
+    <div class="story__lead" data-reveal style="--d:120ms">
+      <p>You spend an evening working something through with an AI: a project, a book, a decision. A week later it’s a blank page. Or a better model comes out, and everything you told the old one stays behind in someone else’s account.</p>
+      <p class="story__idea">PCS starts from a simple idea: your continuity should belong to you, not to the model.</p>
+    </div>
+  </div>
+
+  <ol class="story__days" aria-label="An illustration with fictional records">
+    <li class="moment moment--then" data-reveal>
+      <p class="moment__when">Tuesday evening</p>
+      <div class="moment__ui" data-ui>
+        <p class="moment__model"><span class="moment__chip is-on">Claude</span> Conversation</p>
+        <p class="moment__said">“I want to start photographing the night sky. Where do I begin?”</p>
+        <div class="moment__card">
+          <p class="app__kicker">Stopping point</p>
+          <p class="moment__title">A small atlas of the night</p>
+          <p class="moment__step">Next: choose one familiar constellation and plan a first photograph with the camera I already have.</p>
+        </div>
+      </div>
+      <p class="moment__text">You settle on a first step, keep a stopping point and close PCS.</p>
+    </li>
+    <li class="story__gap" aria-hidden="true" data-reveal style="--d:120ms">
+      <svg viewBox="0 0 200 260" aria-hidden="true" focusable="false"><path d="M100 0C112 83 136 114 200 130 136 146 112 177 100 260 88 177 64 146 0 130 64 114 88 83 100 0Z"/></svg>
+      <span>Two weeks pass.<br>The model changes.</span>
+    </li>
+    <li class="moment moment--now" data-reveal style="--d:240ms">
+      <p class="moment__when">Two weeks later</p>
+      <div class="moment__ui" data-ui>
+        <p class="moment__model"><span class="moment__chip is-on">Local</span> Where you left off</p>
+        <div class="moment__card is-lit">
+          <p class="app__kicker">A place to pick up</p>
+          <p class="moment__title">A small atlas of the night</p>
+          <p class="moment__step">Choose one familiar constellation and plan a first photograph with the camera I already have.</p>
+          <span class="app__button" aria-hidden="true">Review &amp; continue</span>
+        </div>
+      </div>
+      <p class="moment__text">A model on your own PC picks up the same thread: the stopping point, the memory behind it and an editable draft. You decide whether to send it.</p>
+    </li>
+  </ol>
+  <p class="story__note">Illustration with fictional records, not a live AI result. Recall can miss details, and every memory stays open for you to read, fix or forget.</p>
 </section>
 
 <section class="showcase" id="pick-up" aria-labelledby="pick-up-title">
