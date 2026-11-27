@@ -464,10 +464,10 @@ strong { font-weight: 600; }
 
 /* Footer: the mark, built large */
 .footer { background: var(--ground-2); padding: clamp(56px, 7vw, 112px) var(--margin) 28px; }
-.footer__mark { width: 100%; height: auto; max-height: 34svh; object-fit: contain; object-position: left center; }
-.footer__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px var(--gutter); margin-top: 56px; max-width: 980px; }
+.footer__mark { width: 100%; height: auto; max-height: 34svh; object-fit: contain; object-position: center; }
+.footer__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px var(--gutter); margin: 56px auto 0; max-width: 980px; text-align: center; }
 .footer__grid h2 { font-size: var(--step-body); margin-bottom: 10px; }
-.footer__grid a { display: block; width: fit-content; padding-block: 5px; color: var(--muted); text-decoration: none; font-size: var(--step-body); transition: color var(--t-hover) ease; }
+.footer__grid a { display: block; width: fit-content; margin-inline: auto; padding-block: 5px; color: var(--muted); text-decoration: none; font-size: var(--step-body); transition: color var(--t-hover) ease; }
 @media (hover: hover) and (pointer: fine) { .footer__grid a:hover { color: var(--ink); } }
 .footer__last { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 64px; font-size: var(--step-small); color: var(--muted); }
 

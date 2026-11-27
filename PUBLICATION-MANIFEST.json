@@ -1,9 +1,9 @@
 {
   "application_version": "0.9.181",
-  "prepared_utc": "2026-11-26T18:27:10.065520+00:00",
-  "baseline_commit": "6ce35e0503cdc0851b4a4aae244a06c3886645a8",
+  "prepared_utc": "2026-11-27T02:57:07.514023+00:00",
+  "baseline_commit": "3b75204413872d89bc21f34a0c61bc77757d34c9",
   "publication_performed": false,
-  "scope": "Complete site after the 2026-11-26 clean-up (189 unused files removed in commit 6ce35e0) plus the home-page story band. Excludes .git; this manifest and SHA256SUMS.txt are excluded to avoid cycles.",
+  "scope": "Complete site after the 2026-11-26 clean-up, story band and centred footer. Excludes .git; this manifest and SHA256SUMS.txt are excluded to avoid cycles.",
   "files": [
     {
       "path": ".nojekyll",
@@ -17,8 +17,8 @@
     },
     {
       "path": "assets/atlas.css",
-      "bytes": 37876,
-      "sha256": "25c3b96491cdb2242e1492d8dd0a1b281a13f61ad125a0e54600a8405d8c5752"
+      "bytes": 37277,
+      "sha256": "2087792029ea69c3de40c897d214f2273c31ac3a4342c1d7282c507eb9ff49de"
     },
     {
       "path": "assets/atlas.js",
@@ -257,13 +257,13 @@
     },
     {
       "path": "continuity-map.html",
-      "bytes": 109059,
-      "sha256": "3d0647a8a8b8a8b054f986500483a6e95da57e8a0172adcc126eb651aa0fe5fd"
+      "bytes": 109061,
+      "sha256": "e061537a13f69391dcc927a13fbb845f132dbe1c07fb8f6d1e745ac181fa462e"
     },
     {
       "path": "data-and-privacy.html",
-      "bytes": 35725,
-      "sha256": "fa0e3706a72dbfda212c3ae6f22ea6284c330352de6f0757a0930b76f1c96fab"
+      "bytes": 35727,
+      "sha256": "44c84c5dbffba2108436f4f0cb9fe6d332ef5456ee113b18fd60663a33d3e518"
     },
     {
       "path": "DESIGN.md",
@@ -272,23 +272,23 @@
     },
     {
       "path": "getting-started.html",
-      "bytes": 44120,
-      "sha256": "2c1dd614be1905d06e38a58de364f00864a993b2222e11870e0f1e6553984772"
+      "bytes": 44122,
+      "sha256": "32d9053be0e972cf4e02bc5d0429ffde634a07b13711d676b72b13b3cb72c363"
     },
     {
       "path": "index.html",
-      "bytes": 35069,
-      "sha256": "5abffa2905e5bc3531b4f430dc9e909b89b1881afd61645e3555df4609cc7376"
+      "bytes": 35071,
+      "sha256": "488c64890f68ebe08af4c74b9105c677a6ac4e10c2762713f9f964e999039656"
     },
     {
       "path": "local-ai.html",
-      "bytes": 33282,
-      "sha256": "1a28c54f1d3c898252e3ecea0537f5436088e7865f49b8104f7ead7882d2c7be"
+      "bytes": 33284,
+      "sha256": "f0ba20a163b8d4f0c5362f1cc0f9ffd61e8f5604a8a734e6dd4dc06265784c30"
     },
     {
       "path": "memory-control.html",
-      "bytes": 56607,
-      "sha256": "a5f5989f1a6714b8c837d25750c6737f90f6de994bcba0b6b6c7155b6328d424"
+      "bytes": 56609,
+      "sha256": "25920eee22f27a7b5ddcea82c909f437726ccc65b521e0bf20b9c766e6cb91be"
     },
     {
       "path": "PRODUCT.md",
@@ -422,8 +422,8 @@
     },
     {
       "path": "WEBSITE-CHECKS.json",
-      "bytes": 17721,
-      "sha256": "e1a884c3ed814a9241354308c5704fef686ceddb5ed7f7d347a4b2b5d89985dc"
+      "bytes": 18453,
+      "sha256": "9317c802bfb2ff098ab82473f89fb5bfcaa7cae57bfe193f8191968bc1299117"
     }
   ]
 }

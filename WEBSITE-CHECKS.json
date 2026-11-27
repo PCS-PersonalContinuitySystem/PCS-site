@@ -402,5 +402,15 @@
     "design_rules": "Checked against DESIGN.md: chart paper as one section field, square site surfaces, app fragments keep app radii, no eyebrow label, no glow or shadow, no cream in the band, the star as the only motif.",
     "browser": "Served locally over http.server and opened in a Chromium-based browser pane at 1440, 1280, 900 and 390 px: no console errors, no horizontal scroll, panels stack with a vertical dashed line on phones. Reduced-motion and reveal states use the existing data-reveal rules.",
     "limits": "Website checks do not qualify the app. The illustration uses fictional records and is labelled as such."
+  },
+  "update_footer_20261126": {
+    "application_version": "0.9.181",
+    "prepared_utc": "2026-11-27T02:57:07.514023+00:00",
+    "baseline_commit": "3b75204413872d89bc21f34a0c61bc77757d34c9",
+    "publication_performed": false,
+    "status": "static and browser checks passed",
+    "scope": "Footer on every page: the PCS wordmark and the four link columns are centred (assets/atlas.css); the copyright line and Download button keep their places. Stylesheet link version bumped on all six pages.",
+    "browser": "Served locally and opened at 1440 and 390 px: link grid centred (equal 222.5 px margins at 1440), wordmark centred, no horizontal scroll, no console errors.",
+    "limits": "Website checks do not qualify the app."
   }
 }
