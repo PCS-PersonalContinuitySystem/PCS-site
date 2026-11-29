@@ -116,7 +116,11 @@ strong { font-weight: 600; }
   display: flex; align-items: center; justify-content: space-between; gap: 24px;
   padding: 18px var(--margin);
 }
-.masthead__brand { display: block; flex: none; }
+.masthead__brand { display: block; flex: none; text-decoration: none; }
+.masthead__name {
+  display: block; margin-top: 7px; white-space: nowrap;
+  font-size: 12px; line-height: 1.2; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #c9d6bb;
+}
 .masthead__brand img { height: 34px; width: auto; }
 .masthead__nav { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 32px); font-size: var(--step-small); }
 .masthead__nav a:not(.button) {
@@ -596,6 +600,7 @@ strong { font-weight: 600; }
 /* Phone */
 @media (max-width: 640px) {
   .masthead__brand img { height: 28px; }
+  .masthead__name { margin-top: 6px; font-size: 11px; letter-spacing: 0.12em; }
   .hero { padding-top: 32px; row-gap: 72px; }
   .hero__title { font-size: clamp(2.125rem, 9.4vw, 2.75rem); }
   .hero__star { left: 80%; height: 230vw; }
