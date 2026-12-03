@@ -97,3 +97,11 @@ Plain-language copy for non-technical readers. Visible focus, keyboard-operable 
 - On Claude, ChatGPT and OpenRouter, a memory update can send only what changed; PCS fills it in before the review, and the shrink, correction and newer-version protections still apply. One test per version on Claude Sonnet 5.5 with a made-up conversation; not tried on a real vault, ChatGPT, OpenRouter or Claude Haiku. Local, Meta, OpenAI and Google memory writing is unchanged.
 - The In mind right now list shows Still in mind for a memory carried over from an earlier turn; up to six are kept at a time. Display only.
 - 0.9.181 adds no vault reader requirement.
+
+## 0.9.221 website update
+
+- Links, structured metadata and the bug-report version point to 0.9.221 (release tag `v.0.9.221`). Vault requirements: 0.9.153 through 0.9.221 add none.
+- Every app picture is a new PCS 0.9.221 capture with a fictional, key-free vault (see SCREENSHOTS.md): Conversation, the Continuity sky, a theme with Where this came from, a memory in the reader, Lessons, Materials, a notebook and Calendar. The home page tabs read Conversation, Memories and Sky, and the Map band describes the sky.
+- The guides' text is still written for 0.9.181; each guide says so under its title. Setup is now one page and the Library and Map are the Continuity sky, so guide wording about Quick setup steps, Library, Map settings and Views & notes is out of date until the guides are rewritten.
+- The Map demo still runs the PCS 0.9.180 Map, and the home page says so. Diagrams keep their 0.9.180 versions.
+- New share preview `assets/social-preview-0221.png` with the real PCS logo and the full name; the header and footer logo was already the real one and is unchanged.

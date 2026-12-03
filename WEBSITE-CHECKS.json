@@ -1,5 +1,5 @@
 {
-  "application_version": "0.9.180",
+  "application_version": "0.9.221",
   "prepared_utc": "2026-11-19T08:35:00.590325+00:00",
   "baseline_commit": "7e7eeff802c24ff9490cc70ba1b51cffa5d0782c",
   "publication_performed": false,
@@ -191,7 +191,7 @@
           "name": "failure at 1366",
           "ok": true,
           "texts": [
-            "Loading the demo\u2026 | Loading the demo\u2026",
+            "Loading the demo… | Loading the demo…",
             "The demo could not load its records. Reload the page; if it still fails, the site may be missing files. | The demo could not load its records. Reload the page; if it still fails, the site may be missing files."
           ],
           "final": "The demo could not load its records. Reload the page; if it still fails, the site may be missing files. | The demo could not load its records. Reload the page; if it still fails, the site may be missing files. | hidden=false"
@@ -231,7 +231,7 @@
           "name": "loading at 1366",
           "ok": true,
           "texts": [
-            "Loading the demo\u2026 | Loading the demo\u2026",
+            "Loading the demo… | Loading the demo…",
             "[hidden] | "
           ],
           "final": " |  | hidden=true"
@@ -240,7 +240,7 @@
           "name": "loading at 375",
           "ok": true,
           "texts": [
-            "Loading the demo\u2026 | Loading the demo\u2026",
+            "Loading the demo… | Loading the demo…",
             "[hidden] | "
           ],
           "final": " |  | hidden=true"
@@ -412,5 +412,15 @@
     "scope": "Footer on every page: the PCS wordmark and the four link columns are centred (assets/atlas.css); the copyright line and Download button keep their places. Stylesheet link version bumped on all six pages.",
     "browser": "Served locally and opened at 1440 and 390 px: link grid centred (equal 222.5 px margins at 1440), wordmark centred, no horizontal scroll, no console errors.",
     "limits": "Website checks do not qualify the app."
+  },
+  "update_0221": {
+    "application_version": "0.9.221",
+    "prepared_utc": "2026-12-03T04:09:06.231101+00:00",
+    "baseline_commit": "c084e3d80b48db7c27636876e796339ab6b36aa2",
+    "publication_performed": false,
+    "status": "static and browser checks passed",
+    "scope": "New 0.9.221 pictures on every page with matching alt text and captions; home page tabs (Conversation, Memories, Sky), panel text, Map band text and version paragraph; 0.9.221 release links, structured data and bug-report version; guide intro notes say the text was written for 0.9.181; share preview with the real logo; atlas.js plate paths and version tag; records.",
+    "browser": "Opened all six pages from disk in headless Edge at 1440 px: every image loaded (no broken image), each page shows only 0.9.221 pictures, the home showcase's Sky tab swaps the picture and its enlargement to sky-atlas.jpg, the Map band shows sky.jpg with its caption. All 0.9.221 download and release links answered from GitHub. Not checked at phone width.",
+    "limits": "Website checks do not qualify the app. Guide text beyond the pictures, captions and intro notes was not rewritten for 0.9.221."
   }
 }

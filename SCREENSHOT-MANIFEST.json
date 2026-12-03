@@ -1,6 +1,6 @@
 {
-  "version": "0.9.139",
-  "scope": "Fresh PCS 0.9.139 Map captures for the homepage and guides; earlier 0.9.121 and 0.9.120 Map captures retained but no longer displayed; individually versioned 0.9.114 and historical captures.",
+  "version": "0.9.221",
+  "scope": "Fresh PCS 0.9.221 captures for every app picture on the site (refresh_0221); earlier 0.9.139, 0.9.121, 0.9.120 and 0.9.114 captures retained for existing links but no longer displayed.",
   "fictional_data": true,
   "capture_manifest_sha256": "2e0dd91ef2cfb9f9a9848687f3e6d079a3354da927f5fc1e3c1d172ecfd997ec",
   "screenshots": [
@@ -702,5 +702,89 @@
       "inherited_manifest_sha256": "2f149467990a6059cdf2aa7a6f0a62a08c7d2516ebf3c7d75eacb4d6192c5a18",
       "verified_baseline_sha256": "a759ebab9c0fdaff7af5c07951f2663df4af6b6eaf03bf906e64c3f8dbbc6ca7"
     }
-  ]
+  ],
+  "refresh_0221": {
+    "revision": "images-20261202-0221",
+    "prepared_utc": "2026-12-03T04:09:06.231101+00:00",
+    "source_release": "https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v.0.9.221",
+    "window": "1363 x 936 at scale 2",
+    "browser": "headless Microsoft Edge",
+    "vault": "fictional demonstration vault, no saved keys; stopping point, Calendar plans, notebook and lesson added through the page",
+    "ai_requests": 0,
+    "pixel_edits": false,
+    "files": [
+      {
+        "path": "screenshots/0221/calendar.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 317814,
+        "sha256": "61361069a03dfea0ea592263b5dad8b21478b74c43a17dab02337d8d9fad15e8",
+        "subject": "Calendar: the next seven days with five fictional plans, the next five weeks and Monday's plans."
+      },
+      {
+        "path": "screenshots/0221/conversation.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 311546,
+        "sha256": "10af63e90d125fea779e3ccb892a546a7ee226b7e92125a1b39c1a5ad7600ba9",
+        "subject": "Conversation page: Pick up where you left off, with a kept stopping point, its next step and Review & continue."
+      },
+      {
+        "path": "screenshots/0221/lessons.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 356507,
+        "sha256": "236616f44132f73b22b40c065902f7556709e8553a00841287b9edd79c3462d7",
+        "subject": "Lessons in the reader with the fictional lesson Look slightly away."
+      },
+      {
+        "path": "screenshots/0221/materials.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 291339,
+        "sha256": "8e5d4531e3f7dc9a1c09d11d45d137ab268baff274ac6fc1f5576533cc74d1c7",
+        "subject": "The Materials reader with the fictional document Night-sky atlas - page plan.md and the notebook it is in."
+      },
+      {
+        "path": "screenshots/0221/memory.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 372446,
+        "sha256": "c2724d53f04b395a1094ffd58cd949f2cb326337cb16435e910d24a5cbcb5b3d",
+        "subject": "The Night-sky atlas memory open in the sky's reader: dated lines, PCS's thoughts resting on it, Correct it, history and sources."
+      },
+      {
+        "path": "screenshots/0221/notebook.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 277635,
+        "sha256": "7006eb39e39db4c1a169623ffa303985b9e13eb4800d1d12f7ade86dc185f35f",
+        "subject": "The notebook Night-sky atlas with notes, a source and four next steps (one done, one in progress)."
+      },
+      {
+        "path": "screenshots/0221/sky-atlas.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 335507,
+        "sha256": "cdcd8d4591aeb9efaa000bf6b533ba4db18300143e3d63245b2170bac77123e1",
+        "subject": "The Night-sky atlas constellation chosen, with its brightest stars and memories in the reader."
+      },
+      {
+        "path": "screenshots/0221/sky.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 377768,
+        "sha256": "09fa538fbdfe187e1d0b989faf8aa4edcbe407192efcb2acee503f91dac13506",
+        "subject": "The whole sky: constellations of themes, PCS's own thoughts as amber diamonds, the Watch it grow time bar."
+      },
+      {
+        "path": "screenshots/0221/sources.jpg",
+        "width": 2726,
+        "height": 1872,
+        "bytes": 377192,
+        "sha256": "f43e256768c95b54eef48cb5f71731ca2cf0b4dfc8ba37f4e7272c807135122c",
+        "subject": "Continuity with the theme Harrow Point chosen, the saved line about it and Where this came from open on the person's own words."
+      }
+    ]
+  }
 }

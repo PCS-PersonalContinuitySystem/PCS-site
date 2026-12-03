@@ -1,14 +1,49 @@
 {
-  "application_version": "0.9.181",
-  "prepared_utc": "2026-11-29T21:51:26.409530+00:00",
-  "baseline_commit": "adb0952d19afc1d5c1d6ddecd8d0fef29293d196",
+  "application_version": "0.9.221",
+  "prepared_utc": "2026-12-03T04:09:06.231101+00:00",
+  "baseline_commit": "c084e3d80b48db7c27636876e796339ab6b36aa2",
   "publication_performed": false,
-  "scope": "Complete site after the 2026-11-29 update that adds the full name, Personal Continuity System, under the logo and to the home page title. Excludes .git; this manifest and SHA256SUMS.txt are excluded to avoid cycles.",
+  "scope": "Complete site after the 2026-12-02 update for PCS 0.9.221: new 0.9.221 pictures and captions, home page wording beside them, 0.9.221 links, share preview with the real logo, records.",
   "files": [
     {
       "path": ".nojekyll",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 13658,
+      "sha256": "d0188705003882ac117937862250a0676780a16b3138dd178364d086068afa62"
+    },
+    {
+      "path": "PRODUCT.md",
+      "bytes": 13161,
+      "sha256": "3595fdd892e70128c68bf2503dd28dea240e727ada55bfb28cb80c17f3c7f8eb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3692,
+      "sha256": "cb5dc6f048d289bdd8ca6a72162ada78507d06aa23d95db97911e93788fa99f3"
+    },
+    {
+      "path": "SCREENSHOT-MANIFEST.json",
+      "bytes": 43298,
+      "sha256": "c5064721e5d003cb679ffd5780a2a0958d2d6c2b88088b01440880d5ff149975"
+    },
+    {
+      "path": "SCREENSHOTS.md",
+      "bytes": 15882,
+      "sha256": "0f1652ecaad6bd514789b313d44c040f79aac0d4452538a829857c5df272842d"
+    },
+    {
+      "path": "UPLOAD-INSTRUCTIONS.md",
+      "bytes": 1186,
+      "sha256": "4e6756a6053e699dd6494ce2ad1ad28a370989cba522828b0dd2945492e89a00"
+    },
+    {
+      "path": "WEBSITE-CHECKS.json",
+      "bytes": 19605,
+      "sha256": "eef609e2b18d0a1f08081b05e80eda37468af4d693a1688488a0484931e77e1e"
     },
     {
       "path": "assets/atlas-guides.css",
@@ -22,13 +57,8 @@
     },
     {
       "path": "assets/atlas.js",
-      "bytes": 12002,
-      "sha256": "50097da52b0e53725a83f7ff2da77164cee276b5665a9dfec8908e114fcc03ca"
-    },
-    {
-      "path": "assets/fonts/albert-sans-latin-wght.woff2",
-      "bytes": 32020,
-      "sha256": "c2fb6fda415c7bf5926c15aa98f759da45cdc5ac4ac6925a72a84db4eb3862a3"
+      "bytes": 11731,
+      "sha256": "3d2ee1c0c55623fb0fb6f1278a9e993f9479ccea90ec45946c8fbdb632dfd650"
     },
     {
       "path": "assets/fonts/OFL-albert-sans.txt",
@@ -36,9 +66,24 @@
       "sha256": "085e255fdef5201a7c732f2e4fbe58393bf95751d1406bd33af44c8835979f91"
     },
     {
+      "path": "assets/fonts/albert-sans-latin-wght.woff2",
+      "bytes": 32020,
+      "sha256": "c2fb6fda415c7bf5926c15aa98f759da45cdc5ac4ac6925a72a84db4eb3862a3"
+    },
+    {
+      "path": "assets/map-0180/LICENSE-GPL-3.0.txt",
+      "bytes": 34674,
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+    },
+    {
+      "path": "assets/map-0180/NOTICE.txt",
+      "bytes": 1646,
+      "sha256": "ca920dcea4405b84d50b60bc4bf95dcf4f4d35402221abe428da917dd8ca76f7"
+    },
+    {
       "path": "assets/map-0180/app/continuity_library.css",
-      "bytes": 19279,
-      "sha256": "74c29e90cfd5cf75dc65dd116899bb1f37a19fdedde9409c33826b2a62fac38f"
+      "bytes": 19083,
+      "sha256": "0b3ab7b394e44779c03184769c5873e9d06b0d2d67f9ea5deaa7d5bef11d9e56"
     },
     {
       "path": "assets/map-0180/app/continuity_map.css",
@@ -52,33 +97,33 @@
     },
     {
       "path": "assets/map-0180/app/experience.css",
-      "bytes": 6333,
-      "sha256": "efa09a806829675c1b2dfb2862feeb074171bd831545764a4ddb0486a225ce54"
+      "bytes": 6238,
+      "sha256": "d06399a80e697c49334f69f2865a59c52cf96ca37a8ad25a6772febd347b32a8"
     },
     {
       "path": "assets/map-0180/app/map-space.svg",
-      "bytes": 8127,
-      "sha256": "e36a9ece3e9e6613a7cf75aaf00e6ec47f25e3dc90ced086136cbe8533e44e5e"
+      "bytes": 7987,
+      "sha256": "f9157f63a8bc27e1489c97ee6a8ab8bc9595c8000317e1a9e4f5b990d4ae5dc3"
     },
     {
       "path": "assets/map-0180/app/map_constellations.css",
-      "bytes": 4015,
-      "sha256": "b2a567f9092c98857692258638b88d877bd108d891f078490c003da9e208ed91"
+      "bytes": 3974,
+      "sha256": "f35334030e7c53cd89f3b7034eae25cc7659922dd86750c194c7979457a34267"
     },
     {
       "path": "assets/map-0180/app/map_constellations.js",
-      "bytes": 15061,
-      "sha256": "4b12364ee6c64589da3ecad5db34d3fd758f3c2772d91ec2f07d31dc0b8c02c3"
+      "bytes": 14844,
+      "sha256": "88d339ec9ce36a0e6ba0451df2ccd6658966121200e8d87873e73adb199e4e06"
     },
     {
       "path": "assets/map-0180/app/map_fullscreen_ui.js",
-      "bytes": 6451,
-      "sha256": "f782e55b9445f0bc7aaa899961d650479f8386fd17037636ad33fb296c67d376"
+      "bytes": 6353,
+      "sha256": "19ba8eb559c2590ac5e4c890722bdaf7d163a357d63b5f02ee182ec97fcc7104"
     },
     {
       "path": "assets/map-0180/app/map_layouts.js",
-      "bytes": 18146,
-      "sha256": "af6fe3d26689db1ad36f62b4fffa7fd5c1c2d24b3466a1328081e8d409599d9f"
+      "bytes": 17862,
+      "sha256": "c6fae30be13952d99de96987ba7a627b0cbc38ac59ec341285f1a8f8659e6e2c"
     },
     {
       "path": "assets/map-0180/app/map_shell.css",
@@ -87,8 +132,8 @@
     },
     {
       "path": "assets/map-0180/app/map_space.css",
-      "bytes": 18369,
-      "sha256": "d1d34d3683f2194b2e62afcddb04db7809ab8817caeddeae5941a4834ac9558d"
+      "bytes": 18111,
+      "sha256": "717b0199e2867b206a8d8a3c78a865a7c4bce91ff2bdf9fa75acacff934f02ee"
     },
     {
       "path": "assets/map-0180/app/settings_navigation.css",
@@ -97,8 +142,8 @@
     },
     {
       "path": "assets/map-0180/app/source_evidence_ui.js",
-      "bytes": 3813,
-      "sha256": "a9653e603113b69fefb28194aa81d30d1733a2b1d4e28b283ffd8c82c7911d2b"
+      "bytes": 3763,
+      "sha256": "5110a4b8a32b39bcec4ef8ad81b1bda220716e69b5a3bb7061d7e25e8b74ad96"
     },
     {
       "path": "assets/map-0180/app/style.css",
@@ -112,8 +157,8 @@
     },
     {
       "path": "assets/map-0180/app/workspace_usability.css",
-      "bytes": 6416,
-      "sha256": "30c575d20d068a42e6ac7d0d221df4ca86109f00bded9a1e31b1d795af0ae411"
+      "bytes": 6322,
+      "sha256": "98e2f78fbd5dc73166e788e5e8087499b45e6bac8626a9ab3507e7d57c5f8731"
     },
     {
       "path": "assets/map-0180/data/bundle-30days-all.json",
@@ -186,39 +231,29 @@
       "sha256": "4e326c283597fcd8b5c4068ce22129790220c9705783402086fc1855be174a17"
     },
     {
-      "path": "assets/map-0180/LICENSE-GPL-3.0.txt",
-      "bytes": 34906,
-      "sha256": "cde3a5c4c116f8cde7ba83ee7a4a885bc591164195b6123bfcbcdc3a52f9a88c"
-    },
-    {
       "path": "assets/map-0180/map-demo-frame-r2.html",
-      "bytes": 17963,
-      "sha256": "0015cce27d01f7cb8dbf98857f55bf2e7a00d3b645d817fab07c4e48b04a2fa8"
-    },
-    {
-      "path": "assets/map-0180/NOTICE.txt",
-      "bytes": 1646,
-      "sha256": "ca920dcea4405b84d50b60bc4bf95dcf4f4d35402221abe428da917dd8ca76f7"
+      "bytes": 17824,
+      "sha256": "64026615a72437e7ce9b4e06148d1ac4b7fbd752531278289780ad4f166685ee"
     },
     {
       "path": "assets/map-demo-0180.css",
-      "bytes": 587,
-      "sha256": "a1d3f98318d72075f09877b061a72e94c861dd4fb53cfc428781b2cff05e5b73"
+      "bytes": 577,
+      "sha256": "a8549f18a38b52788303a1d7c4f47002419b461789fed5b02567873c3b489c49"
     },
     {
       "path": "assets/pcs-local-context-0180.svg",
-      "bytes": 5360,
-      "sha256": "7f6e9593665b67b1e21db3755be10c0d88e45d4e858c4a3de72a8c1f1148406d"
+      "bytes": 5308,
+      "sha256": "b99ebc0f397dd9fea6bdd3a0bbb068c5e37caf6b36a7c0f6920511f32f4a0ded"
     },
     {
       "path": "assets/pcs-memory-flow-0180.svg",
-      "bytes": 9131,
-      "sha256": "13a564318f4623290d1196b6cf7cf5d46e5c9cd2aae256f44b0fedbf3690dc83"
+      "bytes": 9026,
+      "sha256": "bddfe5038c7c5475f8186e8bbc4aa921742dca0254fe173aaa9f6b991a1e7143"
     },
     {
       "path": "assets/pcs-perspective-flow-0180.svg",
-      "bytes": 4804,
-      "sha256": "9669bac3bc0f144bdc878ea7d8aa4a861e9c8aa2619dbbe66378dd1c4dfc03e3"
+      "bytes": 4754,
+      "sha256": "753429df64404a13f878e8d912210c99ef8b20f56080cc1e51b437cb1b874af0"
     },
     {
       "path": "assets/pcs-star.svg",
@@ -241,6 +276,11 @@
       "sha256": "2a4cc7e36723aa063591e7eefab6189e3dbe647fda1a0952906abc4626b3a0a6"
     },
     {
+      "path": "assets/social-preview-0221.png",
+      "bytes": 92700,
+      "sha256": "c27d9bffcd8bf62977252925028d4e76a1c226f706f048f8c2b813bd497e3d3b"
+    },
+    {
       "path": "assets/social-preview-plain.png",
       "bytes": 58637,
       "sha256": "b029ef1cb6b176379e5173ed9d5c56d12e7e3552eeeafa47bcb93aed68255665"
@@ -257,48 +297,33 @@
     },
     {
       "path": "continuity-map.html",
-      "bytes": 109196,
-      "sha256": "d94d1af531a95f53f41f2d83d9b9d25e84181fb7e2115a65fa84f1eeeb9354bf"
+      "bytes": 109199,
+      "sha256": "41b37fe2b436a68284338147b914b9e55c7eeb0be352ccc506026ea5bb3cd531"
     },
     {
       "path": "data-and-privacy.html",
-      "bytes": 35862,
-      "sha256": "7f3abf7af570247e611e169fe38a2265796c9cd593553797f68456c784df5021"
-    },
-    {
-      "path": "DESIGN.md",
-      "bytes": 13658,
-      "sha256": "d0188705003882ac117937862250a0676780a16b3138dd178364d086068afa62"
+      "bytes": 36208,
+      "sha256": "1d518f5c9fcc9def96d4f89b2bdeceaa4cdcaf6dbb6308d6035f0956e83899cf"
     },
     {
       "path": "getting-started.html",
-      "bytes": 44257,
-      "sha256": "2b5b608c93b6fa7fcccb677a4cf7dc07071ebddd5417e01f37a7f1fde6e02295"
+      "bytes": 44888,
+      "sha256": "b34a577fec982728e445e59abfaee798a836b94ad64a9132343f0c61949f2c44"
     },
     {
       "path": "index.html",
-      "bytes": 35264,
-      "sha256": "39aac082b543c665a92ab06c21517846bd8258ff41df3f2c07b68626b2a6d705"
+      "bytes": 35575,
+      "sha256": "68ba8465582b0c79e4e74f4f017d5ac3bde881c7dc98edd0e9075169dde4bdf4"
     },
     {
       "path": "local-ai.html",
-      "bytes": 33419,
-      "sha256": "5165cac8c48645e06434477aadcffdd474222d5c11055907cc388c082728039b"
+      "bytes": 33898,
+      "sha256": "8eaee7ca1f86260d9e142517f351ac5ece2d224358e8f22ede1569e689c42716"
     },
     {
       "path": "memory-control.html",
-      "bytes": 56744,
-      "sha256": "c49cc96eb1b6cafa2495288bdcc8d7bcd75adccd38318c302425513ccbfc6b21"
-    },
-    {
-      "path": "PRODUCT.md",
-      "bytes": 12084,
-      "sha256": "a94680987e2589780d40c3188c8bab410fd6561049574a30069a11ee447d3343"
-    },
-    {
-      "path": "README.md",
-      "bytes": 3420,
-      "sha256": "8512c80fdae0b5fe8c0f89696acea1bcf1fdf4ba8fdacfeba28541819a0f0663"
+      "bytes": 57156,
+      "sha256": "f704846e74d38dcc725460034ea811238e12bea182be0c433c7ff8fce5bce563"
     },
     {
       "path": "robots.txt",
@@ -306,14 +331,49 @@
       "sha256": "5c0e5862bf4da3983972448ec1df52a7543bbc817c1b432a3cf262fb91ae089b"
     },
     {
-      "path": "SCREENSHOT-MANIFEST.json",
-      "bytes": 39569,
-      "sha256": "9820290f159b5089cd354d7f6e96b7b24e840b310e41e2aaad1c5981fe7ef420"
+      "path": "screenshots/0221/calendar.jpg",
+      "bytes": 317814,
+      "sha256": "61361069a03dfea0ea592263b5dad8b21478b74c43a17dab02337d8d9fad15e8"
     },
     {
-      "path": "SCREENSHOTS.md",
-      "bytes": 13247,
-      "sha256": "08610a65dc74ebc2dc6e9c3402c1f1a3e72c5de62a18b7b32092b475e9bd152f"
+      "path": "screenshots/0221/conversation.jpg",
+      "bytes": 311546,
+      "sha256": "10af63e90d125fea779e3ccb892a546a7ee226b7e92125a1b39c1a5ad7600ba9"
+    },
+    {
+      "path": "screenshots/0221/lessons.jpg",
+      "bytes": 356507,
+      "sha256": "236616f44132f73b22b40c065902f7556709e8553a00841287b9edd79c3462d7"
+    },
+    {
+      "path": "screenshots/0221/materials.jpg",
+      "bytes": 291339,
+      "sha256": "8e5d4531e3f7dc9a1c09d11d45d137ab268baff274ac6fc1f5576533cc74d1c7"
+    },
+    {
+      "path": "screenshots/0221/memory.jpg",
+      "bytes": 372446,
+      "sha256": "c2724d53f04b395a1094ffd58cd949f2cb326337cb16435e910d24a5cbcb5b3d"
+    },
+    {
+      "path": "screenshots/0221/notebook.jpg",
+      "bytes": 277635,
+      "sha256": "7006eb39e39db4c1a169623ffa303985b9e13eb4800d1d12f7ade86dc185f35f"
+    },
+    {
+      "path": "screenshots/0221/sky-atlas.jpg",
+      "bytes": 335507,
+      "sha256": "cdcd8d4591aeb9efaa000bf6b533ba4db18300143e3d63245b2170bac77123e1"
+    },
+    {
+      "path": "screenshots/0221/sky.jpg",
+      "bytes": 377768,
+      "sha256": "09fa538fbdfe187e1d0b989faf8aa4edcbe407192efcb2acee503f91dac13506"
+    },
+    {
+      "path": "screenshots/0221/sources.jpg",
+      "bytes": 377192,
+      "sha256": "f43e256768c95b54eef48cb5f71731ca2cf0b4dfc8ba37f4e7272c807135122c"
     },
     {
       "path": "screenshots/pcs-calendar-0114.png",
@@ -413,17 +473,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 862,
-      "sha256": "cb6820f2a3883741f7a0817b5988f296cab459a1c395f25a1d0eeae357c3d315"
-    },
-    {
-      "path": "UPLOAD-INSTRUCTIONS.md",
-      "bytes": 1249,
-      "sha256": "2858646a62c0e6e7f17c4b4758d5466cf2be664c3e215fc7113a28e3478e0d4d"
-    },
-    {
-      "path": "WEBSITE-CHECKS.json",
-      "bytes": 18453,
-      "sha256": "9317c802bfb2ff098ab82473f89fb5bfcaa7cae57bfe193f8191968bc1299117"
+      "sha256": "7ed46aee8dbb2826d986dad6799e8e03b7584cd3975a34c5be914d6e43097f8d"
     }
   ]
 }

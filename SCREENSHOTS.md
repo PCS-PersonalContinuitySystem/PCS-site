@@ -1,5 +1,25 @@
 # Picture and diagram provenance
 
+## December 2, 2026 update for PCS 0.9.221
+
+Nine new captures of the published PCS 0.9.221 interface replace every app picture on the site. They were taken from a copy of the 0.9.221 release tree, served on this PC through the managed build launcher, with headless Microsoft Edge at a 1363 × 936 window and scale 2 (2726 × 1872, JPEG). The vault is a fictional demonstration vault with no saved keys: about twenty invented memories (a night-sky atlas, an astronomy club, sourdough, a transit app, a balcony garden) and twelve PCS Perspective records written by a script, not by a model from a conversation. The stopping point, five Calendar plans, the notebook and the lesson were added by hand through the page, and the two Materials documents were written for the capture. No conversation was started, no model or provider request was made, and no microphone, OBS capture or personal vault was used. PCS was closed with **Quit PCS**. There are no pixel edits or crops.
+
+| Picture | What it shows |
+| --- | --- |
+| [calendar.jpg](screenshots/0221/calendar.jpg) | Calendar: the next seven days with five fictional plans, the next five weeks and Monday's plans. |
+| [conversation.jpg](screenshots/0221/conversation.jpg) | Conversation page: Pick up where you left off, with a kept stopping point, its next step and Review & continue. |
+| [lessons.jpg](screenshots/0221/lessons.jpg) | Lessons in the reader with the fictional lesson Look slightly away. |
+| [materials.jpg](screenshots/0221/materials.jpg) | The Materials reader with the fictional document Night-sky atlas - page plan.md and the notebook it is in. |
+| [memory.jpg](screenshots/0221/memory.jpg) | The Night-sky atlas memory open in the sky's reader: dated lines, PCS's thoughts resting on it, Correct it, history and sources. |
+| [notebook.jpg](screenshots/0221/notebook.jpg) | The notebook Night-sky atlas with notes, a source and four next steps (one done, one in progress). |
+| [sky-atlas.jpg](screenshots/0221/sky-atlas.jpg) | The Night-sky atlas constellation chosen, with its brightest stars and memories in the reader. |
+| [sky.jpg](screenshots/0221/sky.jpg) | The whole sky: constellations of themes, PCS's own thoughts as amber diamonds, the Watch it grow time bar. |
+| [sources.jpg](screenshots/0221/sources.jpg) | Continuity with the theme Harrow Point chosen, the saved line about it and Where this came from open on the person's own words. |
+
+The 0.9.114 and 0.9.139 captures below stay in the repository for existing links; no page displays them now. The header and footer logo was already the real PCS logo and is unchanged. The share preview `assets/social-preview-0221.png` (1200 × 630) is a hand-made card with the real logo, not an app capture.
+
+---
+
 ## November 18, 2026 update for PCS 0.9.180
 
 Three new hand-authored diagrams replace the ones the guides displayed. None is an app capture or a live AI result, and none guarantees recall or model accuracy.

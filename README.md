@@ -2,14 +2,14 @@
 
 The source of the **[PCS website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)**. PCS is a free Windows app that keeps your AI conversations, memories and notes on your PC, so you can switch models and pick up where you left off.
 
-[Visit the website](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · [Download PCS 0.9.181](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.181/PCS-0.9.181-Windows-x64.zip) · [Application repository](https://github.com/PCS-PersonalContinuitySystem/PCS) · [Discord](https://discord.com/invite/2ssCQhNgAN)
+[Visit the website](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · [Download PCS 0.9.221](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Windows-x64.zip) · [Application repository](https://github.com/PCS-PersonalContinuitySystem/PCS) · [Discord](https://discord.com/invite/2ssCQhNgAN)
 
 ## Pages
 
 | Page | What it's for |
 | --- | --- |
 | [Home](index.html) | What PCS is, the story behind it, the interface and the download. |
-| [Map demo](continuity-map.html) | Try the PCS 0.9.180 Continuity Map in the browser on invented records. |
+| [Map demo](continuity-map.html) | Try the earlier PCS 0.9.180 Continuity Map in the browser on invented records. |
 | [Memory](memory-control.html) | Sources, corrections, history, recall and PCS Perspective. |
 | [Local AI](local-ai.html) | Models, hardware, voice and what goes online. |
 | [Get started](getting-started.html) | Install, connect an AI, choose permissions and upgrade safely. |
@@ -19,7 +19,8 @@ The source of the **[PCS website](https://pcs-personalcontinuitysystem.github.io
 
 - A buildless static site. GitHub Pages serves the repository root, and browsing makes no external font, analytics or AI request.
 - The look is the Star Atlas design in [DESIGN.md](DESIGN.md). Shared styles and behaviour are in `assets/atlas.css` and `assets/atlas.js`; the guides add `assets/atlas-guides.css`, and the home page story band uses `assets/story.css`. Albert Sans and its licence are in `assets/fonts/`.
-- Screenshots are real PCS screens (0.9.114 and 0.9.139) with fictional data, never live AI results. Their sources are in [SCREENSHOTS.md](SCREENSHOTS.md).
+- Screenshots are real PCS 0.9.221 screens (`screenshots/0221/`) with a fictional, key-free vault, never live AI results. How they were made is in [SCREENSHOTS.md](SCREENSHOTS.md). The share preview, `assets/social-preview-0221.png`, uses the real PCS logo.
+- The guides' text was written for PCS 0.9.181 and says so under each title; their pictures show 0.9.221.
 - The Map demo runs the unmodified PCS 0.9.180 Map client (`assets/map-0180/app/`, GPL-3.0-only, notice and licence beside it) in a frame. A small script, `assets/map-0180/demo-shim-r2.js`, answers its requests from the 12 recorded files in `assets/map-0180/data/`, made from an invented vault. It makes no AI request, reads no vault and stores nothing.
 
 ## Keep the wording honest
@@ -34,5 +35,5 @@ Every claim about PCS must match [PRODUCT.md](PRODUCT.md) and the current releas
 ## Preview and update
 
 - **Preview:** from the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`.
-- **New PCS version:** update the download, release and checksum links on all six pages (including the structured data and bug-report version), [PRODUCT.md](PRODUCT.md), this README and the dates in `sitemap.xml`. Keep the Map demo, diagrams and screenshots at their real versions.
+- **New PCS version:** update the download, release and checksum links on all six pages (including the structured data and bug-report version), [PRODUCT.md](PRODUCT.md), this README and the dates in `sitemap.xml`. Use the release's real tag (0.9.221's is `v.0.9.221`). Keep the Map demo, diagrams and screenshots at their real versions.
 - **Records:** `WEBSITE-CHECKS.json` notes what was checked for each update. `PUBLICATION-MANIFEST.json` and `SHA256SUMS.txt` list every file with its checksum. They record checks made, not proof that the live site or the app works.
