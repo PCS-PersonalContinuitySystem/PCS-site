@@ -1,0 +1,17 @@
+/* PCS website sky demo: the frame around the unmodified PCS 0.9.221 sky and reader styles.
+   Website demo code, GPL-3.0-only. */
+/* The app's main area fills its window; here the window is this frame. */
+html, body { height: 100%; }
+body.pcs-sky-demo { overflow: hidden; }
+.demo-notice { position: fixed; z-index: 20; top: 66px; left: 16px; width: min(520px, calc(100% - 32px)); margin: 0;
+  padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text);
+  font-size: 15px; line-height: 1.5; box-shadow: 0 12px 36px rgb(0 0 0 / 45%); }
+.demo-noscript { margin: 0; padding: 24px; color: var(--text); }
+@media (max-width: 900px) {
+  /* The app stacks the reader under the sky here and scrolls between them. */
+  .demo-notice { top: 112px; }
+}
+@media (max-width: 680px) {
+  /* On a phone the app's main area leaves room for its sidebar above it; this frame has no sidebar. */
+  body.pcs-sky-demo main { height: 100dvh; min-height: 0; }
+}

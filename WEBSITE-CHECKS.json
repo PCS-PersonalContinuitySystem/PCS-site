@@ -374,7 +374,8 @@
         "No full accessibility audit, screen reader or cross-browser qualification.",
         "The real PCS server was not run for a side-by-side comparison; the client code and recorded responses are the app's own."
       ]
-    }
+    },
+    "superseded_by": "update_sky_demo_20261203"
   },
   "update_0181": {
     "application_version": "0.9.181",
@@ -422,5 +423,35 @@
     "scope": "Second picture set: twenty PCS 0.9.221 pictures, one subject per place, with new alt text and captions; a setup picture added to the getting-started vault section; home page plates, line band and tiles; atlas.js plate paths and version tag. Carries again the two files the 2026-12-02 upload did not include (assets/atlas.js, assets/social-preview-0221.png).",
     "browser": "Opened all six pages from disk in headless Edge at 1440 px: every image loads and its width matches its attributes; the home showcase tabs swap picture and enlargement (Conversation, Memories, Sky); the line band, the three square tiles and the new setup figure in getting-started were looked at on the page. Not checked at phone width.",
     "limits": "Website checks do not qualify the app. Guide text beyond the pictures, captions and intro notes was not rewritten for 0.9.221."
+  },
+  "update_sky_demo_20261203": {
+    "application_version": "0.9.221",
+    "prepared_utc": "2026-12-03T19:25:33.683491+00:00",
+    "baseline_commit": "2049c53077627a44575d1c839abcbdb9aa822b5c",
+    "publication_performed": false,
+    "status": "static and browser checks passed",
+    "scope": "New Map demo: the unmodified PCS 0.9.221 sky and reader (assets/sky-0221/app/) in a frame, answered by assets/sky-0221/demo-shim.js from assets/sky-0221/data/sky-demo.json, which holds PCS 0.9.221's own answers to the sky's requests (Continuity Map overview for all 36 Sky settings combinations, the records behind every theme and link, saved memories, PCS Perspective and the Map presentation) on an invented, key-free vault: Robin's year, 19 memories saved revision by revision, 3 notebooks, 43 source passages, 12 PCS Perspective thoughts in 5 threads written for the demo, one note on a link. continuity-map.html rewritten around it with every record listed; the home page's Map band line and button updated; README, PRODUCT, sitemap dates and records refreshed. The 0.9.180 demo files stay, unlinked.",
+    "source_release": "https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v.0.9.221",
+    "app_files_sha256": {
+      "sky_reader_ui.js": "37b57e3f4eb0321f4876414322c33e19bd36ea911e773068a67d45f69af82b00",
+      "sky_reader.css": "2a180b69b74bc77025d5fc60ce26c8309609f654c3f85af61736050a969cc564",
+      "style.css": "af2a6703efff81056b823a1d849945b4b083e9bdd076b4d209d9878acc3d17d1"
+    },
+    "data_file": {
+      "path": "assets/sky-0221/data/sky-demo.json",
+      "bytes": 1387305,
+      "sha256": "48225f99e96720ba6f59aead8fdbd5e405eba51cd25b518e0f181da61b275084",
+      "recorded_now": "2026-12-03T12:00:00+00:00",
+      "sets": 36,
+      "check": "decoded back to the recorded answers for every set before writing"
+    },
+    "left_out": [
+      "Only records containing these words (needs PCS; the field is switched off in the demo)",
+      "PCS Perspective runtime and permission state",
+      "model name on PCS's own thoughts (written for the demo)"
+    ],
+    "static": "Every href and src in continuity-map.html, index.html and the frame resolves; ids unique; tags balanced; the three app files are byte-identical to pcs/static in PCS-0.9.221-Source.zip.",
+    "browser": "Served locally with Python http.server through the managed launcher and opened in the Claude desktop browser pane. Frame at 1400x860: the sky loads with no console message; a star's records with quotes, source excerpts and Show more; a memory; Talk about this and the More tools show their notices; Only PCS's and a thread; Watch it grow; Sky settings -> Saved labels only and Back to the usual sky; search; Hide this theme, Hidden and Show again; a note edited and saved; Compare with. Frame at 375x812: the reader stacks under the sky and the frame fills its window. Page at 1440x900 and 390x844: intro, frame, caption, article and record list; no sideways overflow. With the data file missing, the sky and the reader say the demo could not load its records.",
+    "limits": "Website checks do not qualify the app. Not checked: Firefox and Safari, a real phone, the live GitHub Pages copy (not uploaded). The guides' text is still written for 0.9.181; the memory guide's Continuity Map paragraph still describes the earlier Map."
   }
 }

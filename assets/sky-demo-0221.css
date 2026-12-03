@@ -1,0 +1,10 @@
+/* Sky demo page (PCS 0.9.221): the band that holds the app's Continuity sky. */
+.sky-demo-band { padding: 0 var(--margin) clamp(64px, 8vw, 120px); }
+.sky-demo-frame { display: block; width: 100%; height: clamp(640px, calc(100vh - 24px), 1000px); border: 0; background: var(--ground); }
+.sky-demo-band .map-caption { margin-top: 18px; }
+.sky-demo-label { margin-top: 20px; }
+@media (max-width: 640px) {
+  .sky-demo-band { padding-inline: 0; }
+  .sky-demo-band .map-caption { padding-inline: var(--margin); }
+  .sky-demo-frame { height: clamp(560px, calc(100svh - 16px), 900px); }
+}

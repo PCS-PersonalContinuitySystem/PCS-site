@@ -57,7 +57,7 @@ Continuity belongs to the person, not the model. PCS keeps the saved records (co
 
 - Genuine 0.9.114 app screenshots with authored fictional data in `screenshots/pcs-*-0114.png` (conversation, library, map, materials, notebook, calendar, memory lessons, memory links). Provenance in `SCREENSHOT-MANIFEST.json`.
 - Fresh 0.9.139 Map screenshots: `screenshots/pcs-map-0139.jpg` (homepage, full screen) and `screenshots/pcs-map-focus-0139.png` (guides), made with a hand-written fictional demonstration vault and no live AI result. Provenance in `SCREENSHOT-MANIFEST.json`.
-- An interactive Continuity Map demo (`continuity-map.html`): the unmodified PCS 0.9.180 Map client in `assets/map-0180/`, answered from responses recorded with PCS 0.9.180's Map code on an invented 86-record vault (Mara's story plus a night-sky strand).
+- An interactive Continuity sky demo (`continuity-map.html`): the unmodified PCS 0.9.221 sky and reader in `assets/sky-0221/`, answered from responses recorded with PCS 0.9.221's own code on an invented vault (Robin's year: 19 memories, 3 notebooks, 12 PCS Perspective thoughts written for the demo). The earlier 0.9.180 Map demo files stay in `assets/map-0180/`, unlinked.
 - Five guides: getting started, memory, local AI, data and privacy, map demo.
 - No testimonials, user counts, press, benchmarks or customer logos exist. Do not invent any.
 
@@ -103,5 +103,5 @@ Plain-language copy for non-technical readers. Visible focus, keyboard-operable 
 - Links, structured metadata and the bug-report version point to 0.9.221 (release tag `v.0.9.221`). Vault requirements: 0.9.153 through 0.9.221 add none.
 - Every app picture is a PCS 0.9.221 capture with a fictional, key-free vault (see SCREENSHOTS.md), one subject per place: the home page shows the full welcome, a person's memories, the whole sky, a line between two themes and three square tiles (a book, a notebook, the Calendar agenda); the guides show the one-page setup, Get acquainted, the Materials shelf, every connection, Local AI's settings, a book, Backup & restore, Calendar privacy, a correction preview, links and settled marks, a lesson and a notebook. The home page tabs read Conversation, Memories and Sky, and the Map band describes the sky.
 - The guides' text is still written for 0.9.181; each guide says so under its title. Setup is now one page and the Library and Map are the Continuity sky, so guide wording about Quick setup steps, Library, Map settings and Views & notes is out of date until the guides are rewritten.
-- The Map demo still runs the PCS 0.9.180 Map, and the home page says so. Diagrams keep their 0.9.180 versions.
+- The Map demo runs the PCS 0.9.221 sky (updated December 3, 2026); the home page's Map band says so. Diagrams keep their 0.9.180 versions.
 - New share preview `assets/social-preview-0221.png` with the real PCS logo and the full name; the header and footer logo was already the real one and is unchanged.

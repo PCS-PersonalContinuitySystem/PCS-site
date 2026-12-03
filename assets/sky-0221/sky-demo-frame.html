@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <title>PCS 0.9.221 sky demo (invented records)</title>
+  <meta name="theme-color" content="#101920">
+  <link rel="icon" type="image/svg+xml" href="../pcs-star.svg">
+  <!-- PCS 0.9.221 sky and reader: unmodified first-party PCS code (GPL-3.0-only); see NOTICE.txt. -->
+  <link rel="stylesheet" href="app/style.css?v=0221-r1">
+  <link rel="stylesheet" href="app/sky_reader.css?v=0221-r1">
+  <link rel="stylesheet" href="demo-frame.css?v=0221-r1">
+  <script src="app/sky_reader_ui.js?v=0221-r1" defer></script>
+  <script src="demo-shim.js?v=0221-r1" defer></script>
+</head>
+<body class="pcs-sky-demo">
+<main>
+      <section class="page content-page" id="page-memories" aria-label="Continuity: the sky, with invented records">
+<noscript><p class="demo-noscript">The sky demo needs JavaScript. Robin’s invented records can still be read on the demo page below the sky.</p></noscript>
+        <div id="sky-view" class="sky-view">
+          <div id="sky-stage" class="sky-stage">
+            <canvas id="sky-canvas" class="sky-canvas" tabindex="0" aria-label="Your sky of saved themes. Drag to move and scroll to zoom. Arrow keys move, plus and minus zoom, and 0 shows the whole sky. Every memory is also in the reader list."></canvas>
+            <div class="sky-top">
+              <input id="sky-search" type="search" maxlength="80" autocomplete="off" placeholder="Find a memory, a name, a phrase…" aria-label="Find a memory, a name or a phrase">
+              <select id="sky-show" aria-label="Show on the sky"><option value="all">Show everything</option><option value="lately">Saved lately</option><option value="quiet">Gone quiet</option><option value="strong">Strongest links</option><option value="start">Told at Start</option></select>
+              <select id="sky-whose" aria-label="Whose memories to show"><option value="both">Yours and PCS's</option><option value="yours">Only yours</option><option value="pcs">Only PCS's</option></select>
+              <span class="sky-gap-flex"></span>
+              <button id="sky-reader-toggle" class="button secondary" type="button" aria-pressed="false">Hide reader</button>
+              <button id="sky-more-toggle" class="button secondary" type="button" aria-expanded="false" aria-controls="sky-more">More</button>
+            </div>
+            <section id="sky-more" class="sky-more" aria-label="More for your memories" hidden>
+              <h3>The sky</h3>
+              <div class="sky-more-row"><button id="sky-open-stars" class="button secondary" type="button">All stars</button><button id="sky-open-notes" class="button secondary" type="button">Your notes</button><button id="sky-open-hidden" class="button secondary" type="button">Hidden</button><button id="sky-open-settings" class="button secondary" type="button">Sky settings</button><button id="sky-open-about" class="button secondary" type="button">About this sky</button></div>
+              <p>A list of every theme, the notes you left on links, what you have hidden, what the sky reads, and how to read it. <button id="sky-refresh" class="text-button" type="button">Refresh the sky</button></p>
+              <h3>Search and memory tools</h3>
+              <div class="sky-more-row"><button id="sky-tool-search" class="button secondary" type="button">Search everything saved</button><button id="sky-tool-records" class="button secondary" type="button">Notebooks and all records</button><button id="sky-tool-lessons" class="button secondary" type="button">Lessons</button><button id="sky-tool-recall" class="button secondary" type="button">Recall and upkeep</button></div>
+              <p>These open as pages in the reader, beside the sky. The sky itself is read on your PC and makes no AI request.</p>
+            </section>
+            <div class="sky-zoom"><button id="sky-full" type="button" aria-label="Full screen" aria-pressed="false" title="Full screen">⛶</button><button id="sky-fit" type="button" aria-label="Show the whole sky" title="Whole sky">⤢</button><button id="sky-zoom-in" type="button" aria-label="Zoom in">+</button><button id="sky-zoom-out" type="button" aria-label="Zoom out">−</button></div>
+            <div id="sky-time-row" class="sky-time"><button id="sky-play" class="button secondary" type="button">▶ Watch it grow</button><div class="sky-time-track"><div id="sky-hist" class="sky-hist" aria-hidden="true"></div><input id="sky-time" type="range" min="0" max="11" value="11" step="1" aria-label="Show your sky as it stood on an earlier day, from the first thing saved to today"></div><output id="sky-time-label" for="sky-time"></output></div>
+            <p id="sky-status" class="sky-status" role="status" aria-live="polite"></p>
+            <div id="sky-grip" class="sky-grip" role="separator" aria-orientation="vertical" aria-label="Drag to resize the reader, or use the left and right arrow keys" tabindex="0"></div>
+            <section id="sky-pane" class="sky-pane" aria-label="Reader"><div id="sky-pane-body"></div></section>
+          </div>
+        </div>
+      </section>
+</main>
+<p id="demo-notice" class="demo-notice" role="status" aria-live="polite" hidden></p>
+<script>
+// If the sky or this demo's script did not start (for example a missing file),
+// say so in the sky instead of leaving it empty.
+window.addEventListener("load", function () {
+  if (window.PCSSkyDemoStarted) return;
+  var status = document.getElementById("sky-status");
+  if (status) { status.textContent = "The demo could not load its records. Reload the page; if it still fails, the site may be missing files."; status.hidden = false; }
+});
+</script>
+</body>
+</html>
