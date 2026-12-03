@@ -28,12 +28,20 @@
 .prose.dan-year .month{color:var(--paper-ink,#14242b);opacity:1}
 .prose.dan-year details>summary{padding-right:3.2rem;text-decoration:none}
 .prose.dan-year .paper{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.65;background:#faf7ed;color:#16262b;padding:1.1rem;margin:.8rem 0}
-.prose.dan-year .desk{margin:1.5rem 0 2.5rem;padding:1rem;border:1px solid #879785}
+.prose.dan-year .desk{margin:1.5rem 0 2.5rem;padding:0;background:transparent;border:1px solid #879785}
 .prose.dan-year .desk h3{margin:2rem 0 .75rem;color:#14242b}
 .prose.dan-year .desk p{margin:.9rem 0;line-height:1.65}
-.prose.dan-year .desk h2{color:#14242b}
+.prose.dan-year .desk>summary{font-size:1.36rem;font-weight:650;text-decoration:none;padding:1rem 3.2rem 1rem 1rem}.prose.dan-year .desk>summary:focus-visible{outline:2px solid var(--green)}.prose.dan-year .desk[open]>summary{background:var(--paper-2)}
 .prose.dan-year .entry summary::after{flex-shrink:0}
 .prose.dan-year .entry details>summary{padding-right:3.2rem}
 .prose.dan-year .entry.thought{border-color:#ad7014}
 .prose.dan-year .entry{border-color:#327783}
 .prose.dan-year .desk details{margin:.7rem 0}
+
+.prose.dan-year .year-month{margin:.55rem 0;background:transparent;border-top:1px solid #87978575}
+.prose.dan-year .year-month>summary{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1rem;padding:1rem 3rem 1rem .8rem;text-decoration:none}
+.prose.dan-year .year-month>summary span{font-size:1.36rem;font-weight:650}
+.prose.dan-year .year-month>summary em{font-weight:400;font-size:1rem}
+.prose.dan-year .year-month[open]>summary{background:var(--paper-2)}
+.prose.dan-year .year-month>summary:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.prose.dan-year .year-month>.month-entries{padding:0}

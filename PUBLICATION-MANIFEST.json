@@ -1,6 +1,6 @@
 {
   "application_version": "0.9.221",
-  "prepared_utc": "2026-12-03T20:48:40.616586+00:00",
+  "prepared_utc": "2026-12-03T21:05:47.307698+00:00",
   "baseline_commit": "bc9d522467871249fbabceaada529835dfcdeda7",
   "publication_performed": false,
   "scope": "Dan’s year, the radio project, home introduction and site records. Fictional demo prepared locally.",
@@ -42,8 +42,8 @@
     },
     {
       "path": "WEBSITE-CHECKS.json",
-      "bytes": 907,
-      "sha256": "cb20bc441af91c5f3367c07d0ea0c27391a15168d80e7397ed6ce7f852924e7c"
+      "bytes": 1276,
+      "sha256": "e2ddcc9737304aec4de72e14939edbba7f4d1db7a3b9e61ecc8f21cb72cb0fac"
     },
     {
       "path": "assets/atlas-guides.css",
@@ -337,8 +337,8 @@
     },
     {
       "path": "assets/sky-demo-0221.css",
-      "bytes": 2436,
-      "sha256": "9d6a218d8776848b8235a837adb10263988f3c0dc69ef9d34b3fd0b9c1254580"
+      "bytes": 3292,
+      "sha256": "7899d728c79e58bc22ac5aef62deac158756d16f6b7b18045094de41671eb830"
     },
     {
       "path": "assets/social-preview-0221.png",
@@ -362,8 +362,8 @@
     },
     {
       "path": "continuity-map.html",
-      "bytes": 69264,
-      "sha256": "5d93d43eb974ea9883258c823cd25c542219bcd4bfbe79746eb8ee71229d2631"
+      "bytes": 72269,
+      "sha256": "41addb1bdaffa6667e7c525a550dbeb9de21bd4d106c2b6043d410f438847ce2"
     },
     {
       "path": "data-and-privacy.html",

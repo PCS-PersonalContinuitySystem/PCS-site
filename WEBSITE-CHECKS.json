@@ -11,21 +11,27 @@
   "radio_notebook_revisions": 4,
   "filter_sets": 36,
   "verified_inspect_pages": 2467,
-  "checks": "Local demo links and anchors, PCS vault generation, Materials reads and notebook revisions, Edge opening the Gary thread and an expandable entry. Width 1050 used the portable preview.",
+  "checks": "Local demo links and anchors, PCS vault generation, Materials reads and notebook revisions, Edge opening the Gary thread and an expandable entry, collapsed radio section and nested document links, independent month toggles, keyboard operation and deep links into closed months including the cassette link in Bringing back the radio show. Width 1050 used the portable preview.",
   "browser": [
     {
+      "radioVerified": true,
+      "monthsVerified": true,
       "width": 1366,
       "overflow": 0,
       "steps": 5,
       "errors": []
     },
     {
+      "radioVerified": true,
+      "monthsVerified": true,
       "width": 390,
       "overflow": 0,
       "steps": 5,
       "errors": []
     },
     {
+      "radioVerified": true,
+      "monthsVerified": true,
       "width": 1050,
       "overflow": 0,
       "steps": 5,
