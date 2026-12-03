@@ -5,14 +5,14 @@
 // you leave in memory for this visit only, and makes no request except for this site's own
 // data file. No cookies, storage, analytics or AI requests. Website demo code, GPL-3.0-only.
 (() => {
-  const DATA = "data/sky-demo.json?v=0221-r1";
+  const DATA = "data/sky-demo.json?v=0221-dan2";
   const LOAD_FAILED = "The demo could not load its records. Reload the page; if it still fails, the site may be missing files.";
   const NOT_IN_DEMO = "Not part of this demo: ";
   const MAP = "/api/continuity-map/";
   // The day the invented records were read. The sky takes "now" from Date.now(), so the demo's
   // clock starts there and runs on from the moment this page opened.
   const RECORDED = Date.UTC(2026, 11, 3, 12, 0, 0);
-  const MEMORY_TOTAL = 19;
+  const MEMORY_TOTAL = 66;
   const realNow = Date.now.bind(Date), opened = realNow();
   Date.now = () => RECORDED + (realNow() - opened);
 
@@ -29,7 +29,7 @@
   let data = null;
   const ready = fetch(DATA, {credentials: "omit", cache: "force-cache"})
     .then(response => { if (!response.ok) throw new Error(LOAD_FAILED); return response.json(); })
-    .then(value => { if (!value || value.version !== "0221-r1" || Date.parse(value.recorded_now) !== RECORDED) throw new Error(LOAD_FAILED); data = value; })
+    .then(value => { if (!value || value.version !== "0221-dan2" || Date.parse(value.recorded_now) !== RECORDED) throw new Error(LOAD_FAILED); data = value; })
     .catch(() => { throw new Error(LOAD_FAILED); });
   ready.catch(() => {}); // The sky reports a failure through its own first request; see api().
 

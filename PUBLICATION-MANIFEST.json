@@ -1,9 +1,9 @@
 {
   "application_version": "0.9.221",
-  "prepared_utc": "2026-12-03T19:25:33.683491+00:00",
-  "baseline_commit": "2049c53077627a44575d1c839abcbdb9aa822b5c",
+  "prepared_utc": "2026-12-03T20:48:40.616586+00:00",
+  "baseline_commit": "bc9d522467871249fbabceaada529835dfcdeda7",
   "publication_performed": false,
-  "scope": "Complete site after the 2026-12-03 Map demo update: the PCS 0.9.221 sky demo with Robin's invented records, the rewritten demo page, the home page's Map band line, records.",
+  "scope": "Dan’s year, the radio project, home introduction and site records. Fictional demo prepared locally.",
   "files": [
     {
       "path": ".nojekyll",
@@ -17,13 +17,13 @@
     },
     {
       "path": "PRODUCT.md",
-      "bytes": 13583,
-      "sha256": "1dc12c34ca2a7a7b35885b92fab22b4b1b011584bcdf24d1c184fa591d3dc2ab"
+      "bytes": 13570,
+      "sha256": "8607d4a80bc5f4666cd9d2f8cffd686e374bd7519521f531d712d9fc0e4dc6bb"
     },
     {
       "path": "README.md",
-      "bytes": 3889,
-      "sha256": "b73f51a6b3f9fa359df8a6b3d0354880dddea4aaf9e7179112b54e89219933a9"
+      "bytes": 3928,
+      "sha256": "3848f0a738fa5b2549c4ba8855bd4fd5df5656beee35b0a31fdf2618836a36b4"
     },
     {
       "path": "SCREENSHOT-MANIFEST.json",
@@ -32,18 +32,18 @@
     },
     {
       "path": "SCREENSHOTS.md",
-      "bytes": 20328,
-      "sha256": "a00bfdac8a1ab287563be57a33b17062db93a83d44d38e4d2762d77f135e5e43"
+      "bytes": 20476,
+      "sha256": "27b6178a153387272e5c61665d64d077d43b2ac1aa6b028afcc5dd1618d8b213"
     },
     {
       "path": "UPLOAD-INSTRUCTIONS.md",
-      "bytes": 1186,
-      "sha256": "4e6756a6053e699dd6494ce2ad1ad28a370989cba522828b0dd2945492e89a00"
+      "bytes": 1203,
+      "sha256": "758989054e396cb47f4f235bf6f06914d5173c2a41dc4f2a69dba712694128c8"
     },
     {
       "path": "WEBSITE-CHECKS.json",
-      "bytes": 22965,
-      "sha256": "e4eb9649419f99dfd6dc6a4d50982ed3208f8e8f9c0f8bc26f66dece8a8a090d"
+      "bytes": 907,
+      "sha256": "cb20bc441af91c5f3367c07d0ea0c27391a15168d80e7397ed6ce7f852924e7c"
     },
     {
       "path": "assets/atlas-guides.css",
@@ -52,13 +52,13 @@
     },
     {
       "path": "assets/atlas.css",
-      "bytes": 37578,
-      "sha256": "624cc5d7a783062b58a26f5a4511718f3084acba227b433736ada0ec6f58b070"
+      "bytes": 38221,
+      "sha256": "3ec08f73d274072d48d0649c838cfb915f4f1540520be968a11e47c64a7deecc"
     },
     {
       "path": "assets/atlas.js",
-      "bytes": 11726,
-      "sha256": "ee3b6985561decdb3697c5413920e06926dad958ad734c90de904b10ed061a09"
+      "bytes": 11974,
+      "sha256": "3a7b22813816cd890c189d4a2a589b83b5c3b0a5f23ac889da7c442550ae7832"
     },
     {
       "path": "assets/fonts/OFL-albert-sans.txt",
@@ -72,8 +72,8 @@
     },
     {
       "path": "assets/map-0180/LICENSE-GPL-3.0.txt",
-      "bytes": 34674,
-      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+      "bytes": 34906,
+      "sha256": "cde3a5c4c116f8cde7ba83ee7a4a885bc591164195b6123bfcbcdc3a52f9a88c"
     },
     {
       "path": "assets/map-0180/NOTICE.txt",
@@ -82,8 +82,8 @@
     },
     {
       "path": "assets/map-0180/app/continuity_library.css",
-      "bytes": 19083,
-      "sha256": "0b3ab7b394e44779c03184769c5873e9d06b0d2d67f9ea5deaa7d5bef11d9e56"
+      "bytes": 19279,
+      "sha256": "74c29e90cfd5cf75dc65dd116899bb1f37a19fdedde9409c33826b2a62fac38f"
     },
     {
       "path": "assets/map-0180/app/continuity_map.css",
@@ -97,33 +97,33 @@
     },
     {
       "path": "assets/map-0180/app/experience.css",
-      "bytes": 6238,
-      "sha256": "d06399a80e697c49334f69f2865a59c52cf96ca37a8ad25a6772febd347b32a8"
+      "bytes": 6333,
+      "sha256": "efa09a806829675c1b2dfb2862feeb074171bd831545764a4ddb0486a225ce54"
     },
     {
       "path": "assets/map-0180/app/map-space.svg",
-      "bytes": 7987,
-      "sha256": "f9157f63a8bc27e1489c97ee6a8ab8bc9595c8000317e1a9e4f5b990d4ae5dc3"
+      "bytes": 8127,
+      "sha256": "e36a9ece3e9e6613a7cf75aaf00e6ec47f25e3dc90ced086136cbe8533e44e5e"
     },
     {
       "path": "assets/map-0180/app/map_constellations.css",
-      "bytes": 3974,
-      "sha256": "f35334030e7c53cd89f3b7034eae25cc7659922dd86750c194c7979457a34267"
+      "bytes": 4015,
+      "sha256": "b2a567f9092c98857692258638b88d877bd108d891f078490c003da9e208ed91"
     },
     {
       "path": "assets/map-0180/app/map_constellations.js",
-      "bytes": 14844,
-      "sha256": "88d339ec9ce36a0e6ba0451df2ccd6658966121200e8d87873e73adb199e4e06"
+      "bytes": 15061,
+      "sha256": "4b12364ee6c64589da3ecad5db34d3fd758f3c2772d91ec2f07d31dc0b8c02c3"
     },
     {
       "path": "assets/map-0180/app/map_fullscreen_ui.js",
-      "bytes": 6353,
-      "sha256": "19ba8eb559c2590ac5e4c890722bdaf7d163a357d63b5f02ee182ec97fcc7104"
+      "bytes": 6451,
+      "sha256": "f782e55b9445f0bc7aaa899961d650479f8386fd17037636ad33fb296c67d376"
     },
     {
       "path": "assets/map-0180/app/map_layouts.js",
-      "bytes": 17862,
-      "sha256": "c6fae30be13952d99de96987ba7a627b0cbc38ac59ec341285f1a8f8659e6e2c"
+      "bytes": 18146,
+      "sha256": "af6fe3d26689db1ad36f62b4fffa7fd5c1c2d24b3466a1328081e8d409599d9f"
     },
     {
       "path": "assets/map-0180/app/map_shell.css",
@@ -132,8 +132,8 @@
     },
     {
       "path": "assets/map-0180/app/map_space.css",
-      "bytes": 18111,
-      "sha256": "717b0199e2867b206a8d8a3c78a865a7c4bce91ff2bdf9fa75acacff934f02ee"
+      "bytes": 18369,
+      "sha256": "d1d34d3683f2194b2e62afcddb04db7809ab8817caeddeae5941a4834ac9558d"
     },
     {
       "path": "assets/map-0180/app/settings_navigation.css",
@@ -142,8 +142,8 @@
     },
     {
       "path": "assets/map-0180/app/source_evidence_ui.js",
-      "bytes": 3763,
-      "sha256": "5110a4b8a32b39bcec4ef8ad81b1bda220716e69b5a3bb7061d7e25e8b74ad96"
+      "bytes": 3813,
+      "sha256": "a9653e603113b69fefb28194aa81d30d1733a2b1d4e28b283ffd8c82c7911d2b"
     },
     {
       "path": "assets/map-0180/app/style.css",
@@ -157,8 +157,8 @@
     },
     {
       "path": "assets/map-0180/app/workspace_usability.css",
-      "bytes": 6322,
-      "sha256": "98e2f78fbd5dc73166e788e5e8087499b45e6bac8626a9ab3507e7d57c5f8731"
+      "bytes": 6416,
+      "sha256": "30c575d20d068a42e6ac7d0d221df4ca86109f00bded9a1e31b1d795af0ae411"
     },
     {
       "path": "assets/map-0180/data/bundle-30days-all.json",
@@ -232,28 +232,28 @@
     },
     {
       "path": "assets/map-0180/map-demo-frame-r2.html",
-      "bytes": 17824,
-      "sha256": "64026615a72437e7ce9b4e06148d1ac4b7fbd752531278289780ad4f166685ee"
+      "bytes": 17963,
+      "sha256": "0015cce27d01f7cb8dbf98857f55bf2e7a00d3b645d817fab07c4e48b04a2fa8"
     },
     {
       "path": "assets/map-demo-0180.css",
-      "bytes": 577,
-      "sha256": "a8549f18a38b52788303a1d7c4f47002419b461789fed5b02567873c3b489c49"
+      "bytes": 587,
+      "sha256": "a1d3f98318d72075f09877b061a72e94c861dd4fb53cfc428781b2cff05e5b73"
     },
     {
       "path": "assets/pcs-local-context-0180.svg",
-      "bytes": 5308,
-      "sha256": "b99ebc0f397dd9fea6bdd3a0bbb068c5e37caf6b36a7c0f6920511f32f4a0ded"
+      "bytes": 5360,
+      "sha256": "7f6e9593665b67b1e21db3755be10c0d88e45d4e858c4a3de72a8c1f1148406d"
     },
     {
       "path": "assets/pcs-memory-flow-0180.svg",
-      "bytes": 9026,
-      "sha256": "bddfe5038c7c5475f8186e8bbc4aa921742dca0254fe173aaa9f6b991a1e7143"
+      "bytes": 9131,
+      "sha256": "13a564318f4623290d1196b6cf7cf5d46e5c9cd2aae256f44b0fedbf3690dc83"
     },
     {
       "path": "assets/pcs-perspective-flow-0180.svg",
-      "bytes": 4754,
-      "sha256": "753429df64404a13f878e8d912210c99ef8b20f56080cc1e51b437cb1b874af0"
+      "bytes": 4804,
+      "sha256": "9669bac3bc0f144bdc878ea7d8aa4a861e9c8aa2619dbbe66378dd1c4dfc03e3"
     },
     {
       "path": "assets/pcs-star.svg",
@@ -277,23 +277,23 @@
     },
     {
       "path": "assets/sky-0221/LICENSE-GPL-3.0.txt",
-      "bytes": 34674,
-      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+      "bytes": 34906,
+      "sha256": "cde3a5c4c116f8cde7ba83ee7a4a885bc591164195b6123bfcbcdc3a52f9a88c"
     },
     {
       "path": "assets/sky-0221/NOTICE.txt",
-      "bytes": 1667,
-      "sha256": "55aafb772184af31ea5ac03835b96d3188968c7bf27db742e0c7f70cc3617089"
+      "bytes": 1687,
+      "sha256": "953eac94062f6ab7e9d6a5d940451337e32352ddabb5e68ffdb6d0bb6e3fb13f"
     },
     {
       "path": "assets/sky-0221/app/sky_reader.css",
-      "bytes": 17080,
-      "sha256": "2a180b69b74bc77025d5fc60ce26c8309609f654c3f85af61736050a969cc564"
+      "bytes": 17251,
+      "sha256": "362666a70a9322186535eb514ed530cacfb5ebe1b03fea779e75707149f7e279"
     },
     {
       "path": "assets/sky-0221/app/sky_reader_ui.js",
-      "bytes": 127708,
-      "sha256": "37b57e3f4eb0321f4876414322c33e19bd36ea911e773068a67d45f69af82b00"
+      "bytes": 129023,
+      "sha256": "b86aee3f77f76042d294b3bfa28960bd1a30a89d6ee905ec1ac66976cbca1fba"
     },
     {
       "path": "assets/sky-0221/app/style.css",
@@ -302,28 +302,43 @@
     },
     {
       "path": "assets/sky-0221/data/sky-demo.json",
-      "bytes": 1387305,
-      "sha256": "48225f99e96720ba6f59aead8fdbd5e405eba51cd25b518e0f181da61b275084"
+      "bytes": 1623773,
+      "sha256": "29341d9e489b70222b9229c9400a9acac2f59cf74f2979e766c532f8395d3615"
     },
     {
       "path": "assets/sky-0221/demo-frame.css",
-      "bytes": 992,
-      "sha256": "dfa697e14a35ea584bc026b31986980d635d0008d81d86e6884e61465d837204"
+      "bytes": 1009,
+      "sha256": "a8f729f20a40ee320a2a285627e9cb14f054cb2fc3a53df99807e88206612042"
     },
     {
       "path": "assets/sky-0221/demo-shim.js",
-      "bytes": 8979,
-      "sha256": "6d8cb0edab8ff25d70eeff0754456035e925059632d20551ed0e6a1150ba81cb"
+      "bytes": 8983,
+      "sha256": "b9943ca15c0053a8d62749275522cc29aac357b67067755ca12ce5c1d2837e23"
+    },
+    {
+      "path": "assets/sky-0221/materials/01-Wednesday-first-draft.txt",
+      "bytes": 609,
+      "sha256": "f94ca5bad0b147a9a0f713c9da9026c155dcb6f8d506b621262295289d66345b"
+    },
+    {
+      "path": "assets/sky-0221/materials/02-Two-takes.txt",
+      "bytes": 521,
+      "sha256": "7d4cb83caa2d8c12b5ee82e95f6c416195335298a060fe474cf0e85f0e05080c"
+    },
+    {
+      "path": "assets/sky-0221/materials/03-Wednesday-Ray-cut.txt",
+      "bytes": 616,
+      "sha256": "20e6d6e458a69d3be015c6c7a232b49c0c0b41be137c5c82c652adc978ab9fc2"
     },
     {
       "path": "assets/sky-0221/sky-demo-frame.html",
       "bytes": 5833,
-      "sha256": "092646160cd99d5b42f31ed8567353a55fe21f4f1e9fdab90b0872a3d2718560"
+      "sha256": "d3267228e97ee3c419c71c365f4813232a95301e8b6e5ed180ae15e66e396030"
     },
     {
       "path": "assets/sky-demo-0221.css",
-      "bytes": 582,
-      "sha256": "17755203ce8f11751310e2c8e473d5703a6bff65d8315aadcde96ea47b517b0e"
+      "bytes": 2436,
+      "sha256": "9d6a218d8776848b8235a837adb10263988f3c0dc69ef9d34b3fd0b9c1254580"
     },
     {
       "path": "assets/social-preview-0221.png",
@@ -342,38 +357,38 @@
     },
     {
       "path": "assets/story.css",
-      "bytes": 4215,
-      "sha256": "d00ca172040bdbf3e6e0f7ed447879348e664f4d294d11356c65243bfe6a121d"
+      "bytes": 4263,
+      "sha256": "355b2d024ba950b11f3e41b46bb7c98edebbcd83267970354c6e1f6cada8d1f4"
     },
     {
       "path": "continuity-map.html",
-      "bytes": 52355,
-      "sha256": "4c530d15e74b0fde55fd9456a191ba47780ef599911a95241f253d9a56e24ebc"
+      "bytes": 69264,
+      "sha256": "5d93d43eb974ea9883258c823cd25c542219bcd4bfbe79746eb8ee71229d2631"
     },
     {
       "path": "data-and-privacy.html",
-      "bytes": 36211,
-      "sha256": "7e9b883f94526c0166b267d82a50a5aa5c02a4ceea84cf99993f7150541707ba"
+      "bytes": 36365,
+      "sha256": "14f18ddbb99cfb6128d96b4790bc677611a913dd49a82f9f0ce5155339a3401a"
     },
     {
       "path": "getting-started.html",
-      "bytes": 45537,
-      "sha256": "53e40764b1f764cff7b38a3360bf1f5ddd09aa49afa32dd0e52e813ccedabb2e"
+      "bytes": 45601,
+      "sha256": "4c503c0cb681c4a1e6130296530f76ff74189653f30fa3b3a5de1b3bfed49283"
     },
     {
       "path": "index.html",
-      "bytes": 35637,
-      "sha256": "c9dbb864486b143cd2c5ed803e15c8f7e546809de574c24f9081801d900ee9a6"
+      "bytes": 35746,
+      "sha256": "228509ba21e207c28eb2fd494d1f791ca9a5f34a12b1af204a3a796cd435c2a2"
     },
     {
       "path": "local-ai.html",
-      "bytes": 34040,
-      "sha256": "7b037a8e78321bea4e4cabd139e683862ca057bc2ff999898967ec19164f0a3b"
+      "bytes": 34190,
+      "sha256": "4a78194f5c40f6977dafc5169f10a79c82a695a2e7885fd699380d6ab8ede09c"
     },
     {
       "path": "memory-control.html",
-      "bytes": 56953,
-      "sha256": "07507267ad6b551b3bb31021661bd2113271e737f85f125ecad5bf49756877f2"
+      "bytes": 57238,
+      "sha256": "4ce13427a994bb7b5cb31f51b354652fee819a3d6db20d30a85e96bdba44c5d1"
     },
     {
       "path": "robots.txt",
@@ -592,8 +607,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 862,
-      "sha256": "554a7904869e7a218517e197a788ea8a0e781f61578f3cbc2e97f9fb7ebbe2b6"
+      "bytes": 871,
+      "sha256": "4c65be1a1042a7c8a10799e575fff796f3a24b1adf41d2ff41d2829927c65ca3"
     }
   ]
 }

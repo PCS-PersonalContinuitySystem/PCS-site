@@ -57,7 +57,7 @@ Continuity belongs to the person, not the model. PCS keeps the saved records (co
 
 - Genuine 0.9.114 app screenshots with authored fictional data in `screenshots/pcs-*-0114.png` (conversation, library, map, materials, notebook, calendar, memory lessons, memory links). Provenance in `SCREENSHOT-MANIFEST.json`.
 - Fresh 0.9.139 Map screenshots: `screenshots/pcs-map-0139.jpg` (homepage, full screen) and `screenshots/pcs-map-focus-0139.png` (guides), made with a hand-written fictional demonstration vault and no live AI result. Provenance in `SCREENSHOT-MANIFEST.json`.
-- An interactive Continuity sky demo (`continuity-map.html`): the unmodified PCS 0.9.221 sky and reader in `assets/sky-0221/`, answered from responses recorded with PCS 0.9.221's own code on an invented vault (Robin's year: 19 memories, 3 notebooks, 12 PCS Perspective thoughts written for the demo). The earlier 0.9.180 Map demo files stay in `assets/map-0180/`, unlinked.
+- An interactive Continuity sky demo (`continuity-map.html`): the unmodified PCS 0.9.221 sky and reader in `assets/sky-0221/`, answered from responses recorded with PCS 0.9.221's own code on an invented vault (Dan’s year, with 66 memories, four notebooks and 24 scripted PCS thoughts). The earlier 0.9.180 Map demo files stay in `assets/map-0180/`, unlinked.
 - Five guides: getting started, memory, local AI, data and privacy, map demo.
 - No testimonials, user counts, press, benchmarks or customer logos exist. Do not invent any.
 
