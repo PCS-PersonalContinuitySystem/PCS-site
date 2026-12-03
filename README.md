@@ -19,7 +19,7 @@ The source of the **[PCS website](https://pcs-personalcontinuitysystem.github.io
 
 - A buildless static site. GitHub Pages serves the repository root, and browsing makes no external font, analytics or AI request.
 - The look is the Star Atlas design in [DESIGN.md](DESIGN.md). Shared styles and behaviour are in `assets/atlas.css` and `assets/atlas.js`; the guides add `assets/atlas-guides.css`, and the home page story band uses `assets/story.css`. Albert Sans and its licence are in `assets/fonts/`.
-- Screenshots are real PCS 0.9.221 screens (`screenshots/0221/`) with a fictional, key-free vault, never live AI results. How they were made is in [SCREENSHOTS.md](SCREENSHOTS.md). The share preview, `assets/social-preview-0221.png`, uses the real PCS logo.
+- Screenshots are real PCS 0.9.221 screens (`screenshots/0221/`) with fictional, key-free vaults, never live AI results; the home page tiles and the Sky picture are regions of the window. How each was made is in [SCREENSHOTS.md](SCREENSHOTS.md). The share preview, `assets/social-preview-0221.png`, uses the real PCS logo.
 - The guides' text was written for PCS 0.9.181 and says so under each title; their pictures show 0.9.221.
 - The Map demo runs the unmodified PCS 0.9.180 Map client (`assets/map-0180/app/`, GPL-3.0-only, notice and licence beside it) in a frame. A small script, `assets/map-0180/demo-shim-r2.js`, answers its requests from the 12 recorded files in `assets/map-0180/data/`, made from an invented vault. It makes no AI request, reads no vault and stores nothing.
 

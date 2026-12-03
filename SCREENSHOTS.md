@@ -1,11 +1,38 @@
 # Picture and diagram provenance
 
-## December 2, 2026 update for PCS 0.9.221
+## December 3, 2026: picture set for PCS 0.9.221
 
-Nine new captures of the published PCS 0.9.221 interface replace every app picture on the site. They were taken from a copy of the 0.9.221 release tree, served on this PC through the managed build launcher, with headless Microsoft Edge at a 1363 × 936 window and scale 2 (2726 × 1872, JPEG). The vault is a fictional demonstration vault with no saved keys: about twenty invented memories (a night-sky atlas, an astronomy club, sourdough, a transit app, a balcony garden) and twelve PCS Perspective records written by a script, not by a model from a conversation. The stopping point, five Calendar plans, the notebook and the lesson were added by hand through the page, and the two Materials documents were written for the capture. No conversation was started, no model or provider request was made, and no microphone, OBS capture or personal vault was used. PCS was closed with **Quit PCS**. There are no pixel edits or crops.
+Twenty captures of the published PCS 0.9.221 interface, one subject per place on the site. Each one is framed for the size it is shown at: the three square tiles on the home page and the Sky picture are regions of the window, the rest are whole windows. They were taken from a copy of the 0.9.221 release tree, served on this PC through the managed build launcher, with headless Microsoft Edge at scale 2 (1.62 for the 1680-wide windows), then re-encoded at 2048 pixels wide where wider. There are no pixel edits.
 
-| Picture | What it shows |
-| --- | --- |
+The vault is a fictional demonstration vault with no saved keys: about twenty invented memories (a night-sky atlas, an astronomy club, sourdough, a transit app, a balcony garden) and twelve PCS Perspective records, written by a script, not by a model from a conversation. Added by hand through the page for these pictures: a stopping point, nine Calendar plans, a notebook with notes, two sources and steps, a lesson with three linked memories, a settled mark and a Came from link, a note on a line, two kept reading places, and three Markdown documents written for the capture. A correction was previewed and not saved; Local was chosen in Settings and not saved. The setup and Get acquainted pictures come from a separate empty data folder: the vault was created in the page and its first setup marked finished by a script, with no credentials. No conversation was started, no model or provider request was made, and no microphone, OBS capture or personal vault was used. Each PCS was closed with **Quit PCS**.
+
+| Picture | Shown on | What it shows |
+| --- | --- | --- |
+| [conversation.jpg](screenshots/0221/conversation.jpg) | home (Conversation tab, enlargement); full-size viewer on every guide | Conversation page: Pick up where you left off with a kept stopping point and next step, and the Your sky, Reading and notebooks and Today cards filled. |
+| [memories.jpg](screenshots/0221/memories.jpg) | home (Memories tab); Local AI guide | The theme Mara in the sky's reader: linked themes, what is saved about her, Where this came from open on the original words. |
+| [sky.jpg](screenshots/0221/sky.jpg) | home (Sky tab) | The whole sky: constellations of themes, PCS's own thoughts as amber diamonds, the Watch it grow time bar. |
+| [line.jpg](screenshots/0221/line.jpg) | home (line band); memory guide | The line between Mara and the Pleiades: why the two are linked, a private note on the line, the two saved records and their source words. |
+| [tile-read.jpg](screenshots/0221/tile-read.jpg) | home (Read tile) | The opening of a long fictional document, open as a book in the Materials reader. |
+| [tile-write.jpg](screenshots/0221/tile-write.jpg) | home (Write tile) | A notebook with notes, two sources, next steps, its constellation and progress. |
+| [tile-plan.jpg](screenshots/0221/tile-plan.jpg) | home (Plan tile) | Calendar agenda: the next seven days and later plans. |
+| [setup.jpg](screenshots/0221/setup.jpg) | getting-started (vault section) | First page on a new installation: the one-page setup with step 1, the vault passphrase, and step 2, who you will talk with. |
+| [acquaint.jpg](screenshots/0221/acquaint.jpg) | getting-started (Or get acquainted) | A new, empty vault: Say hello when you are ready, with Get acquainted. |
+| [shelf.jpg](screenshots/0221/shelf.jpg) | getting-started (Add voice, documents and other tools) | The Materials shelf: Pick up where you left off and the shelf as covers. |
+| [settings-connection.jpg](screenshots/0221/settings-connection.jpg) | getting-started (Change AI models) | Settings, Who PCS talks with: every connection, Claude chosen. |
+| [local-ai.jpg](screenshots/0221/local-ai.jpg) | Local AI guide | Local on this PC: the tested Gemma model and llama.cpp CUDA runtime, Download to folder and Use existing files. |
+| [book.jpg](screenshots/0221/book.jpg) | Local AI guide | The long fictional document open as a book at the kept place, with the reader's tools. |
+| [backup.jpg](screenshots/0221/backup.jpg) | Data and privacy guide | The Backup & restore window. |
+| [materials.jpg](screenshots/0221/materials.jpg) | Data and privacy guide; memory guide; getting-started link | The page plan document in the Materials reader, with its notebook and kept place. |
+| [calendar.jpg](screenshots/0221/calendar.jpg) | Data and privacy guide | Calendar set to Private: the next seven days, five weeks with run-up lines to two goals, Saturday's plans. |
+| [correct.jpg](screenshots/0221/correct.jpg) | memory guide (Inspect a memory and correct it) | Correct this memory in your own words: This was true, but has changed, new wording and its preview (not saved). |
+| [links.jpg](screenshots/0221/links.jpg) | memory guide (Follow how an idea developed) | Settled, links & lessons: a memory marked settled with a Came from link and its reason. |
+| [lessons.jpg](screenshots/0221/lessons.jpg) | memory guide (lessons) | Lessons: the lesson Look slightly away with its story, takeaway and three linked memories, open for editing. |
+| [notebook.jpg](screenshots/0221/notebook.jpg) | memory guide | A notebook with notes, two sources and next steps. |
+
+The first 0.9.221 set (December 2) used near-identical views in several places; three of its files, memory.jpg, sources.jpg and sky-atlas.jpg, are no longer displayed and stay in the repository for existing links. The 0.9.114 and 0.9.139 captures below stay for the same reason.
+
+---
+
 | [calendar.jpg](screenshots/0221/calendar.jpg) | Calendar: the next seven days with five fictional plans, the next five weeks and Monday's plans. |
 | [conversation.jpg](screenshots/0221/conversation.jpg) | Conversation page: Pick up where you left off, with a kept stopping point, its next step and Review & continue. |
 | [lessons.jpg](screenshots/0221/lessons.jpg) | Lessons in the reader with the fictional lesson Look slightly away. |

@@ -61,9 +61,9 @@
     const plates = $$('[data-plate]');
     const zoom = $('.showcase__zoom');
     const shots = {
-      conversation: ['screenshots/refresh-0114/conversation-full.jpg', 'Enlarge the Conversation screenshot'],
-      library: ['screenshots/refresh-0114/library-full.jpg', 'Enlarge the Library screenshot'],
-      map: ['screenshots/pcs-map-0139.jpg', 'Enlarge the Map screenshot'],
+      conversation: ['screenshots/0221/conversation.jpg', 'Enlarge the Conversation screenshot'],
+      library: ['screenshots/0221/memories.jpg', 'Enlarge the memories screenshot'],
+      map: ['screenshots/0221/sky.jpg', 'Enlarge the sky screenshot'],
     };
     const showPlate = (key) => {
       plates.forEach((img) => img.classList.toggle('is-active', img.dataset.plate === key));

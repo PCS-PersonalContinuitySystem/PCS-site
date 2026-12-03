@@ -1,9 +1,9 @@
 {
   "application_version": "0.9.221",
-  "prepared_utc": "2026-12-03T04:09:06.231101+00:00",
-  "baseline_commit": "c084e3d80b48db7c27636876e796339ab6b36aa2",
+  "prepared_utc": "2026-12-03T05:04:46.311958+00:00",
+  "baseline_commit": "00a7c4c313a3b7d8b91ed66f9f616871f325542f",
   "publication_performed": false,
-  "scope": "Complete site after the 2026-12-02 update for PCS 0.9.221: new 0.9.221 pictures and captions, home page wording beside them, 0.9.221 links, share preview with the real logo, records.",
+  "scope": "Complete site after the 2026-12-03 picture update for PCS 0.9.221: twenty pictures, one subject per place, captions, home page plates, band and tiles, share preview with the real logo, records.",
   "files": [
     {
       "path": ".nojekyll",
@@ -17,23 +17,23 @@
     },
     {
       "path": "PRODUCT.md",
-      "bytes": 13161,
-      "sha256": "3595fdd892e70128c68bf2503dd28dea240e727ada55bfb28cb80c17f3c7f8eb"
+      "bytes": 13436,
+      "sha256": "2c03f32207c472e0d459a91635b7dd738068c351811310f93b6842034a7b4084"
     },
     {
       "path": "README.md",
-      "bytes": 3692,
-      "sha256": "cb5dc6f048d289bdd8ca6a72162ada78507d06aa23d95db97911e93788fa99f3"
+      "bytes": 3757,
+      "sha256": "bbf972da62f56e61f3c99141660248ab032adb16cb45a60b8bdee17a667fc868"
     },
     {
       "path": "SCREENSHOT-MANIFEST.json",
-      "bytes": 43298,
-      "sha256": "c5064721e5d003cb679ffd5780a2a0958d2d6c2b88088b01440880d5ff149975"
+      "bytes": 49277,
+      "sha256": "8ecddcda76ba5fc4e92d52a07a6781b0a3ce3fd350c36743b8b13379075989d0"
     },
     {
       "path": "SCREENSHOTS.md",
-      "bytes": 15882,
-      "sha256": "0f1652ecaad6bd514789b313d44c040f79aac0d4452538a829857c5df272842d"
+      "bytes": 20328,
+      "sha256": "a00bfdac8a1ab287563be57a33b17062db93a83d44d38e4d2762d77f135e5e43"
     },
     {
       "path": "UPLOAD-INSTRUCTIONS.md",
@@ -42,8 +42,8 @@
     },
     {
       "path": "WEBSITE-CHECKS.json",
-      "bytes": 19605,
-      "sha256": "eef609e2b18d0a1f08081b05e80eda37468af4d693a1688488a0484931e77e1e"
+      "bytes": 19578,
+      "sha256": "6340acf42d627946b2750d71133e0d9a5ec56357e785fd503271821745b8ceec"
     },
     {
       "path": "assets/atlas-guides.css",
@@ -57,8 +57,8 @@
     },
     {
       "path": "assets/atlas.js",
-      "bytes": 11731,
-      "sha256": "3d2ee1c0c55623fb0fb6f1278a9e993f9479ccea90ec45946c8fbdb632dfd650"
+      "bytes": 11726,
+      "sha256": "ee3b6985561decdb3697c5413920e06926dad958ad734c90de904b10ed061a09"
     },
     {
       "path": "assets/fonts/OFL-albert-sans.txt",
@@ -297,33 +297,33 @@
     },
     {
       "path": "continuity-map.html",
-      "bytes": 109199,
-      "sha256": "41b37fe2b436a68284338147b914b9e55c7eeb0be352ccc506026ea5bb3cd531"
+      "bytes": 109200,
+      "sha256": "0cffef9e9b4d4276778563973b1ea4e0c0b2a791b61dc8fabce3752711d53969"
     },
     {
       "path": "data-and-privacy.html",
-      "bytes": 36208,
-      "sha256": "1d518f5c9fcc9def96d4f89b2bdeceaa4cdcaf6dbb6308d6035f0956e83899cf"
+      "bytes": 36211,
+      "sha256": "7e9b883f94526c0166b267d82a50a5aa5c02a4ceea84cf99993f7150541707ba"
     },
     {
       "path": "getting-started.html",
-      "bytes": 44888,
-      "sha256": "b34a577fec982728e445e59abfaee798a836b94ad64a9132343f0c61949f2c44"
+      "bytes": 45537,
+      "sha256": "53e40764b1f764cff7b38a3360bf1f5ddd09aa49afa32dd0e52e813ccedabb2e"
     },
     {
       "path": "index.html",
-      "bytes": 35575,
-      "sha256": "68ba8465582b0c79e4e74f4f017d5ac3bde881c7dc98edd0e9075169dde4bdf4"
+      "bytes": 35660,
+      "sha256": "6a286726858e24ad069a2d07bd68baa2c2ff841335480374e2a64fedbd6cf218"
     },
     {
       "path": "local-ai.html",
-      "bytes": 33898,
-      "sha256": "8eaee7ca1f86260d9e142517f351ac5ece2d224358e8f22ede1569e689c42716"
+      "bytes": 34040,
+      "sha256": "7b037a8e78321bea4e4cabd139e683862ca057bc2ff999898967ec19164f0a3b"
     },
     {
       "path": "memory-control.html",
-      "bytes": 57156,
-      "sha256": "f704846e74d38dcc725460034ea811238e12bea182be0c433c7ff8fce5bce563"
+      "bytes": 56953,
+      "sha256": "07507267ad6b551b3bb31021661bd2113271e737f85f125ecad5bf49756877f2"
     },
     {
       "path": "robots.txt",
@@ -331,24 +331,64 @@
       "sha256": "5c0e5862bf4da3983972448ec1df52a7543bbc817c1b432a3cf262fb91ae089b"
     },
     {
+      "path": "screenshots/0221/acquaint.jpg",
+      "bytes": 184086,
+      "sha256": "8b87c5975ed44c337cc56bd4160f7134877788ed0d486534c889b5f0accf431c"
+    },
+    {
+      "path": "screenshots/0221/backup.jpg",
+      "bytes": 140842,
+      "sha256": "900985eb62d5185fbc95408fe2dbde36c9d441db3bc8c35a9b9014e76aa82341"
+    },
+    {
+      "path": "screenshots/0221/book.jpg",
+      "bytes": 275090,
+      "sha256": "955db4590ce176f84aac9f77aa8c7b396b6145f0282c68d3f614967ff8ef9ce9"
+    },
+    {
       "path": "screenshots/0221/calendar.jpg",
-      "bytes": 317814,
-      "sha256": "61361069a03dfea0ea592263b5dad8b21478b74c43a17dab02337d8d9fad15e8"
+      "bytes": 247881,
+      "sha256": "0766c886378e2050e947bb0c2394dd6a9a762205cc723b233861dd95a6993996"
     },
     {
       "path": "screenshots/0221/conversation.jpg",
-      "bytes": 311546,
-      "sha256": "10af63e90d125fea779e3ccb892a546a7ee226b7e92125a1b39c1a5ad7600ba9"
+      "bytes": 214619,
+      "sha256": "3703c3adfa3d680acc4d5125f3a80039e04f276a0dea2acb3a9ab66189651620"
+    },
+    {
+      "path": "screenshots/0221/correct.jpg",
+      "bytes": 214798,
+      "sha256": "5d43e38cdfec19ec4491480daade737ebb58f0c913a54348c5595bd1dc638ae8"
     },
     {
       "path": "screenshots/0221/lessons.jpg",
-      "bytes": 356507,
-      "sha256": "236616f44132f73b22b40c065902f7556709e8553a00841287b9edd79c3462d7"
+      "bytes": 244293,
+      "sha256": "c03e99871636d25e73eb9bfde4341c0cc02924ec25d9a8b8bb0a5a6d31b244cc"
+    },
+    {
+      "path": "screenshots/0221/line.jpg",
+      "bytes": 305340,
+      "sha256": "daceab3f9a41fbc7d4e8755f1cca5fea860f77774cdc1f590871112179df0aee"
+    },
+    {
+      "path": "screenshots/0221/links.jpg",
+      "bytes": 119229,
+      "sha256": "b1ff8b5fb4e21136884961b563ae27d9b0263492bf2ac23116890da1c8311295"
+    },
+    {
+      "path": "screenshots/0221/local-ai.jpg",
+      "bytes": 253365,
+      "sha256": "5fac8695b7b9d6088a69a9e9dc78a27eaa8d845185ca38e6bce2f2ea3594a9c1"
     },
     {
       "path": "screenshots/0221/materials.jpg",
-      "bytes": 291339,
-      "sha256": "8e5d4531e3f7dc9a1c09d11d45d137ab268baff274ac6fc1f5576533cc74d1c7"
+      "bytes": 229011,
+      "sha256": "78ed8354fa8b87462428e60bde757489d3ec04d953cf78cdd2f474b2d6b33997"
+    },
+    {
+      "path": "screenshots/0221/memories.jpg",
+      "bytes": 256566,
+      "sha256": "efaf40a4e7547153a1e0ef19286e76a03b23c71f4a1f47a7914e93a5c8e6e574"
     },
     {
       "path": "screenshots/0221/memory.jpg",
@@ -357,8 +397,23 @@
     },
     {
       "path": "screenshots/0221/notebook.jpg",
-      "bytes": 277635,
-      "sha256": "7006eb39e39db4c1a169623ffa303985b9e13eb4800d1d12f7ade86dc185f35f"
+      "bytes": 221758,
+      "sha256": "5c9c02e734ea6ea3522e847f93095b3c1334c01a2c8fd8da3b20f7e946cbdbea"
+    },
+    {
+      "path": "screenshots/0221/settings-connection.jpg",
+      "bytes": 229230,
+      "sha256": "d593b127a6d1c952ca5c1fabe45edf6e1537db561fc7e2bd2637d68e2453284a"
+    },
+    {
+      "path": "screenshots/0221/setup.jpg",
+      "bytes": 204998,
+      "sha256": "56cccc986c5098cb8ea519561829cbf080a124457680379f00c78a51f243d273"
+    },
+    {
+      "path": "screenshots/0221/shelf.jpg",
+      "bytes": 220250,
+      "sha256": "46f1d74eb60b1397ddefd09c3ba212e97bd2fce5f0a81b92d99aaa553dc8288b"
     },
     {
       "path": "screenshots/0221/sky-atlas.jpg",
@@ -367,13 +422,28 @@
     },
     {
       "path": "screenshots/0221/sky.jpg",
-      "bytes": 377768,
-      "sha256": "09fa538fbdfe187e1d0b989faf8aa4edcbe407192efcb2acee503f91dac13506"
+      "bytes": 200631,
+      "sha256": "763560d77677df6cdd259abc6085a4e09d2fc721ce8d7efe5f22418823ea5301"
     },
     {
       "path": "screenshots/0221/sources.jpg",
       "bytes": 377192,
       "sha256": "f43e256768c95b54eef48cb5f71731ca2cf0b4dfc8ba37f4e7272c807135122c"
+    },
+    {
+      "path": "screenshots/0221/tile-plan.jpg",
+      "bytes": 117785,
+      "sha256": "763a56f376f15ddb17b58f48122a60e5b20b888be24b6881d2f4fec9d9f3fdcf"
+    },
+    {
+      "path": "screenshots/0221/tile-read.jpg",
+      "bytes": 172347,
+      "sha256": "f774064be0986e0a8690817e4b39425b86837f17cb0d1216a6657033c63f56ec"
+    },
+    {
+      "path": "screenshots/0221/tile-write.jpg",
+      "bytes": 176239,
+      "sha256": "6d90812eba563565e2693380af00102ba176a6d23602fa469a801334e789ded3"
     },
     {
       "path": "screenshots/pcs-calendar-0114.png",
