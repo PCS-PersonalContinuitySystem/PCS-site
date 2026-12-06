@@ -2,7 +2,7 @@
 
 The source of the **[PCS website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)**. PCS is a free Windows app that keeps your AI conversations, memories and notes on your PC, so you can switch models and pick up where you left off.
 
-[Visit the website](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · [Download PCS 0.9.221](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Windows-x64.zip) · [Application repository](https://github.com/PCS-PersonalContinuitySystem/PCS) · [Discord](https://discord.com/invite/2ssCQhNgAN)
+[Visit the website](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · [Download PCS](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest) · [Application repository](https://github.com/PCS-PersonalContinuitySystem/PCS) · [Discord](https://discord.com/invite/2ssCQhNgAN)
 
 ## Pages
 
@@ -36,5 +36,5 @@ Every claim about PCS must match [PRODUCT.md](PRODUCT.md) and the current releas
 ## Preview and update
 
 - **Preview:** from the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`.
-- **New PCS version:** update the download, release and checksum links on all six pages (including the structured data and bug-report version), [PRODUCT.md](PRODUCT.md), this README and the dates in `sitemap.xml`. Use the release's real tag (0.9.221's is `v.0.9.221`). Keep the sky demo, diagrams and screenshots at their real versions (the demo runs 0.9.224).
+- **New PCS version:** the download, source, checksum and release-notes links need no editing. In the HTML they point to `releases/latest`, and `assets/pcs-latest-release.js` asks GitHub for the newest release when a page opens and sets them to its files, version and Windows ZIP size (elements marked `data-pcs-release`, `data-pcs-version`, `data-pcs-version-value`, `data-pcs-size`). A release ticked "pre-release" is skipped by GitHub's "latest", so publish releases as full releases. Still update by hand, if wanted: text that describes the version's features, `softwareVersion` in the structured data, [PRODUCT.md](PRODUCT.md) and the dates in `sitemap.xml`. Keep the sky demo, diagrams and screenshots at their real versions (the demo runs 0.9.224).
 - **Records:** `WEBSITE-CHECKS.json` notes what was checked for each update. `PUBLICATION-MANIFEST.json` and `SHA256SUMS.txt` list every file with its checksum. They record checks made, not proof that the live site or the app works.
