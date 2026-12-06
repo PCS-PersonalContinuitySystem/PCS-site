@@ -32,4 +32,4 @@ FOR A PARTICULAR PURPOSE. See the GNU General Public License for details.
 A copy of the license is in LICENSE-GPL-3.0.txt beside this file. The PCS
 licensing grant is GNU GPL version 3 only. The complete application source,
 with its LICENSE, COPYRIGHT and THIRD_PARTY files, is
-https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.224/PCS-0.9.224-Source.zip
+https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.224/PCS-0.9.224-Source.zip
