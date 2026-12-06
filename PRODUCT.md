@@ -22,15 +22,15 @@ Continuity belongs to the person, not the model. PCS keeps the saved records (co
 
 ## Operating Context
 
-- Download is a Windows x64 ZIP from GitHub Releases. Extract it to a writable folder, open `Start PCS.exe`, choose **Get started** and follow its six steps (Workspace, Connection, Sharing, Voice, Screen and Review) to create the vault and choose an AI connection.
+- Download is a Windows x64 ZIP from GitHub Releases. Extract it to a writable folder, open `Start PCS.exe`, and set up on one page: a vault passphrase, who to talk with (Claude is chosen first), and what PCS may keep and use (Recommended continuity or Conversation only), with optional Voice and vision.
 - Cloud API connections need the user's provider API key with separate billing. ChatGPT sign-in is an alternative for eligible accounts, subject to account access and usage limits. Local models, runtimes and optional speech packs download separately and need compatible hardware.
-- App areas: Conversation (with a "Where you left off" briefing and saved stopping points), Continuity (Map and Library of memories), Materials (documents, reading notes), Notebooks, Calendar (manual entries and optional conversation assistance), Settings, and optional PCS Perspective (PCS's own interests and open questions, kept apart from the user's memories). Optional voice and OBS screen sharing.
+- App areas: Conversation (with "Pick up where you left off", saved stopping points and Get acquainted), Continuity (the sky of saved themes with a reader), Materials (one shelf for documents, saved web pages, notebooks and PCS's notes), Calendar (manual plans and optional conversation assistance), Settings, Help, and optional PCS Perspective (PCS's own interests and open questions, kept apart from the user's memories). Optional voice and OBS screen sharing.
 - Controls people must learn: Stop, Lock and Quit PCS do different jobs; "Don't save this conversation" is a per-conversation setting.
 - Community: Discord for questions, GitHub Issues for bugs, Ko-fi for optional support.
 
 ## Capabilities and Constraints
 
-- Current Windows application version is 0.9.181. Website changes never change the app version.
+- Current published Windows application version is 0.9.221 (the guides describe 0.9.222). Website changes never change the app version.
 - OpenRouter is a native route in guided setup and across PCS features within the selected model's tool/image support and permissions. It uses its own key, not a second required provider. Free-model inference limits vary and optional web research can charge separately. Do not promise a fixed monthly free quota.
 - Direct Alibaba Qwen access and automatic activity following are retired. Qwen-family models offered by OpenRouter are a separate choice. Manual Activity details, explicit memory approvals, Practice, Conversation pace and PCS Perspective remain. Do not restore the retired Proactive help panel in website instructions.
 - The default Companion direction gives PCS opinions, tastes and dry humor without inventing a human life story. Custom instructions are preserved. Initiative and Conversation pace remain separate controls.
@@ -44,7 +44,7 @@ Continuity belongs to the person, not the model. PCS keeps the saved records (co
 - Switching models keeps saved records; it does not transfer a provider's internal state or guarantee complete recall. Recall can miss details and AI-written memories can be wrong.
 - Main package is Windows x64. Earlier experimental Linux x64 0.9.115 and macOS Apple silicon 0.9.114 builds are available on the previous v0.9.114 release page.
 - Website is a buildless static site served by GitHub Pages from the repository root. No external fonts, analytics or AI dependencies at browse time; everything is served from the repository.
-- Terminology: vault, stopping point, saved memory, saved passage, Continuity Map, Library, Materials, notebook, setup guide (Get started), PCS Perspective, observation (one saved statement in a Local memory), Local, Jev (optional cloud service).
+- Terminology: vault, stopping point, saved memory, saved passage, Continuity sky (stars, lines, reader), Materials shelf, notebook, setup page, PCS Perspective, observation (one saved statement in a Local memory), Local, Jev (optional cloud service).
 
 ## Brand Commitments
 
@@ -57,8 +57,8 @@ Continuity belongs to the person, not the model. PCS keeps the saved records (co
 
 - Genuine 0.9.114 app screenshots with authored fictional data in `screenshots/pcs-*-0114.png` (conversation, library, map, materials, notebook, calendar, memory lessons, memory links). Provenance in `SCREENSHOT-MANIFEST.json`.
 - Fresh 0.9.139 Map screenshots: `screenshots/pcs-map-0139.jpg` (homepage, full screen) and `screenshots/pcs-map-focus-0139.png` (guides), made with a hand-written fictional demonstration vault and no live AI result. Provenance in `SCREENSHOT-MANIFEST.json`.
-- An interactive Continuity sky demo (`continuity-map.html`): the unmodified PCS 0.9.221 sky and reader in `assets/sky-0221/`, answered from responses recorded with PCS 0.9.221's own code on an invented vault (Dan’s year, with 66 memories, four notebooks and 24 scripted PCS thoughts). The earlier 0.9.180 Map demo files stay in `assets/map-0180/`, unlinked.
-- Five guides: getting started, memory, local AI, data and privacy, map demo.
+- An interactive Continuity sky demo (`continuity-map.html`): the unmodified PCS 0.9.224 sky, reader and sound (the Watch it grow opening) in `assets/sky-0223/app/`, answered from responses recorded with PCS 0.9.223's own code (unchanged in 0.9.224) on an invented vault (Dan’s year, with 140 memories, seven notebooks and 45 scripted PCS thoughts). The only thing it keeps on the visitor's browser is the Sound on/off choice. The 0.9.221 demo files in `assets/sky-0221/` and `assets/sky-demo-0221.css`, and the earlier 0.9.180 Map demo files in `assets/map-0180/`, are unlinked.
+- Five guides: getting started, memory, local AI, data and privacy, sky demo (the demo page keeps the file name continuity-map.html). Plus a short page, `ai-journal.html`, on PCS as an AI journal or diary that fills in as you talk (it makes no claim beyond what the guides say: no automatic entries, no mood tracking, no reminders, no phone app).
 - No testimonials, user counts, press, benchmarks or customer logos exist. Do not invent any.
 
 ## Product Principles
@@ -75,9 +75,9 @@ Plain-language copy for non-technical readers. Visible focus, keyboard-operable 
 ## 0.9.164 website update
 
 - New-user setup uses Get acquainted. Each newly opened page using ChatGPT sign-in needs Get ChatGPT ready.
-- The app Map opens on All links, displaying up to 1,000 themes and 10,000 connections. The website demo (0.9.180 Map client) also opens on All links.
+- The Continuity sky shows up to 1,000 themes and 10,000 links, and reads up to 50,000 memories once the whole archive is indexed. The website demo runs the 0.9.224 sky.
 - Local speech on Meta, Claude, ChatGPT and OpenRouter allows 60-second turns, warning at 50.
-- Research starts in Materials → Reference notes; Practice starts in Materials → Notebooks. Activity's selected-account Explore another perspective action is removed.
+- Study research starts in Materials → Add ▾ → Study research…; Practice starts in Materials → Practice ▾.
 - Cloud memory placement and shrinkage checks remain fallible; Google lite can merge drifting subjects. Local separation is unchanged. Small OpenRouter open models need a capable separate Memory model.
 - Windows contains the app, offline runtime and user guides. Source contains tests and build tools. This website package does not qualify the app, devices or a fresh installation.
 
@@ -102,6 +102,6 @@ Plain-language copy for non-technical readers. Visible focus, keyboard-operable 
 
 - Links, structured metadata and the bug-report version point to 0.9.221 (release tag `v.0.9.221`). Vault requirements: 0.9.153 through 0.9.221 add none.
 - Every app picture is a PCS 0.9.221 capture with a fictional, key-free vault (see SCREENSHOTS.md), one subject per place: the home page shows the full welcome, a person's memories, the whole sky, a line between two themes and three square tiles (a book, a notebook, the Calendar agenda); the guides show the one-page setup, Get acquainted, the Materials shelf, every connection, Local AI's settings, a book, Backup & restore, Calendar privacy, a correction preview, links and settled marks, a lesson and a notebook. The home page tabs read Conversation, Memories and Sky, and the Map band describes the sky.
-- The guides' text is still written for 0.9.181; each guide says so under its title. Setup is now one page and the Library and Map are the Continuity sky, so guide wording about Quick setup steps, Library, Map settings and Views & notes is out of date until the guides are rewritten.
+- The four guides (getting-started, memory-control, local-ai, data-and-privacy) were rewritten in December 2026 for the current pages: one-page setup, the Continuity sky, the Materials shelf, the new Calendar, six Settings rooms, and one memory setting (Let memories come to mind on their own) that is on by default.
 - The Map demo runs the PCS 0.9.221 sky (updated December 3, 2026); the home page's Map band says so. Diagrams keep their 0.9.180 versions.
 - New share preview `assets/social-preview-0221.png` with the real PCS logo and the full name; the header and footer logo was already the real one and is unchanged.

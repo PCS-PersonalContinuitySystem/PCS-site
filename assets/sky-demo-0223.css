@@ -1,0 +1,47 @@
+/* Sky demo page (PCS 0.9.223): the band that holds the app's Continuity sky. */
+.sky-demo-band { padding: 0 var(--margin) clamp(64px, 8vw, 120px); }
+.sky-demo-frame { display: block; width: 100%; height: clamp(640px, calc(100vh - 24px), 1000px); border: 0; background: var(--ground); }
+.sky-demo-band .map-caption { margin-top: 18px; }
+.sky-demo-label { margin-top: 20px; }
+@media (max-width: 640px) {
+  .sky-demo-band { padding-inline: 0; }
+  .sky-demo-band .map-caption { padding-inline: var(--margin); }
+  .sky-demo-frame { height: clamp(560px, calc(100svh - 16px), 900px); }
+}
+
+.dan-jump {display:flex; flex-wrap:wrap; gap:.35rem 1rem; margin:1rem 0 2rem}
+.dan-year .entry {margin:1.6rem 0 2.4rem;padding:0 0 0 1.2rem;border-left:2px solid #76b8c2;max-width:43rem}
+.dan-year .entry.thought {border-color:#d9ac60;background:rgba(217,172,96,.055);padding:1rem 1.2rem}
+.dan-year .entry .by {font-size:.9rem;font-weight:650;color:#a1d8df;margin:0 0 .55rem}
+.dan-year .thought .by {color:#f2c681}
+.dan-year .entry p {margin:.5rem 0;line-height:1.65}
+.dan-year summary {cursor:pointer;text-decoration:underline;text-underline-offset:.22em;font-size:.94rem;padding:.5rem 0}
+.dan-year details {margin:.45rem 0 0}
+.dan-year details p,.dan-year .entry .basis {font-size:.95rem}
+.dan-year [id] {scroll-margin-top:6rem}
+.dan-year .month {border-top:1px solid #8886;padding-top:1rem;margin-top:3rem}
+.dan-year .entry:target {outline:1px solid currentColor;outline-offset:.3rem}
+@media(prefers-color-scheme:light){.dan-year .entry .by{color:inherit}}
+
+.prose.dan-year .entry .by{color:#185762}
+.prose.dan-year .entry.thought .by{color:#774511}
+.prose.dan-year .month{color:var(--paper-ink,#14242b);opacity:1}
+.prose.dan-year details>summary{padding-right:3.2rem;text-decoration:none}
+.prose.dan-year .paper{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.65;background:#faf7ed;color:#16262b;padding:1.1rem;margin:.8rem 0}
+.prose.dan-year .desk{margin:1.5rem 0 2.5rem;padding:0;background:transparent;border:1px solid #879785}
+.prose.dan-year .desk h3{margin:2rem 0 .75rem;color:#14242b}
+.prose.dan-year .desk p{margin:.9rem 0;line-height:1.65}
+.prose.dan-year .desk>summary{font-size:1.36rem;font-weight:650;text-decoration:none;padding:1rem 3.2rem 1rem 1rem}.prose.dan-year .desk>summary:focus-visible{outline:2px solid var(--green)}.prose.dan-year .desk[open]>summary{background:var(--paper-2)}
+.prose.dan-year .entry summary::after{flex-shrink:0}
+.prose.dan-year .entry details>summary{padding-right:3.2rem}
+.prose.dan-year .entry.thought{border-color:#ad7014}
+.prose.dan-year .entry{border-color:#327783}
+.prose.dan-year .desk details{margin:.7rem 0}
+
+.prose.dan-year .year-month{margin:.55rem 0;background:transparent;border-top:1px solid #87978575}
+.prose.dan-year .year-month>summary{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1rem;padding:1rem 3rem 1rem .8rem;text-decoration:none}
+.prose.dan-year .year-month>summary span{font-size:1.36rem;font-weight:650}
+.prose.dan-year .year-month>summary em{font-weight:400;font-size:1rem}
+.prose.dan-year .year-month[open]>summary{background:var(--paper-2)}
+.prose.dan-year .year-month>summary:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.prose.dan-year .year-month>.month-entries{padding:0}
