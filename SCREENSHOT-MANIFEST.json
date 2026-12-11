@@ -1,6 +1,6 @@
 {
-  "version": "0.9.221",
-  "scope": "PCS 0.9.221 captures for every app picture on the site (refresh_0221, second set); earlier 0.9.221, 0.9.139, 0.9.121, 0.9.120 and 0.9.114 captures retained for existing links but no longer displayed.",
+  "version": "1.0.0",
+  "scope": "PCS 1.0.0 captures for every app picture on the site except the Read tile (refresh_100, same file names as refresh_0221); the Read tile and earlier 0.9.221, 0.9.139, 0.9.121, 0.9.120 and 0.9.114 captures as recorded below.",
   "fictional_data": true,
   "capture_manifest_sha256": "2e0dd91ef2cfb9f9a9848687f3e6d079a3354da927f5fc1e3c1d172ecfd997ec",
   "screenshots": [
@@ -917,6 +917,231 @@
         "capture": "window 1363x936",
         "shown_on": "memory guide",
         "subject": "A notebook with notes, two sources and next steps."
+      }
+    ]
+  },
+  "refresh_100": {
+    "revision": "images-20261211-100",
+    "prepared_utc": "2026-12-11T10:55:33.292287+00:00",
+    "source_release": "PCS 1.0.0 release tree (built 2026-12-11)",
+    "browser": "headless Microsoft Edge",
+    "vault": "copy of the refresh_0221 fictional demonstration vault, no saved keys; Calendar plans moved nine days by script, two reading places kept again and one passage kept into the notebook through the page; copies of the refresh_0221 empty data folder and new vault for the setup and Get acquainted pictures",
+    "ai_requests": 0,
+    "pixel_edits": false,
+    "reencoded_max_width": 2048,
+    "replaces": "the refresh_0221 files of the same paths; refresh_0221 entries for these paths describe the earlier captures",
+    "not_retaken": [
+      "screenshots/0221/tile-read.jpg"
+    ],
+    "files": [
+      {
+        "path": "screenshots/0221/conversation.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 206893,
+        "sha256": "bc39c059a992dd56d361fd691290365cfd8dfa9c912fc2232ed8ea87b66e1fce",
+        "capture": "window 1680x1154",
+        "shown_on": "home (Conversation tab, enlargement); full-size viewer on every guide",
+        "subject": "Conversation page: Pick up where you left off with a kept stopping point and next step, and the Your sky, Reading and notebooks and Today cards filled.",
+        "change_from_0221": "Same framing; Today lists the plans of the next days."
+      },
+      {
+        "path": "screenshots/0221/memories.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 238656,
+        "sha256": "0f8a3ff340ba3429f73aaee3aa989dab9419110bff60573f4e2537c856296792",
+        "capture": "window 1363x936, reader widened",
+        "shown_on": "home (Memories tab); Local AI guide",
+        "subject": "The theme Mara in the sky's reader: linked themes, what is saved about her, Where this came from open on the original words.",
+        "change_from_0221": "Same framing; the time row has the Sound button."
+      },
+      {
+        "path": "screenshots/0221/sky.jpg",
+        "width": 2048,
+        "height": 1407,
+        "bytes": 179265,
+        "sha256": "b4306846c1ec96319876a02becbcd91e10ed9ff25006d6d1334e92152d3179c0",
+        "capture": "sky area of the window (1077x740), reader hidden",
+        "shown_on": "home (Sky tab); memory guide; AI journal",
+        "subject": "The whole sky: constellations of themes, PCS's own thoughts as amber diamonds, the Watch it grow time bar with its Sound button.",
+        "change_from_0221": "Same framing; Sound on beside Watch it grow."
+      },
+      {
+        "path": "screenshots/0221/line.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 260466,
+        "sha256": "7e0fdcd1a17b502d48533d966db3fe197a9ad88c0e85361dbbca2c84243e2451",
+        "capture": "window 1363x936",
+        "shown_on": "home (line band); memory guide",
+        "subject": "The line between Mara and the Pleiades: why the two are linked, a private note on the line, the two saved records and their source words.",
+        "change_from_0221": "Same framing; only the two linked stars are labelled while a line is chosen."
+      },
+      {
+        "path": "screenshots/0221/tile-write.jpg",
+        "width": 1536,
+        "height": 1536,
+        "bytes": 189651,
+        "sha256": "f597b2d8f456642e5401f49927e05454a8c2a85cd77167d81d8f6f8200b177c1",
+        "capture": "region 768x768 of a 1090x936 window",
+        "shown_on": "home (Write tile)",
+        "subject": "A notebook with notes, two sources, PCS's notes on each document (none yet) and a passage under Your passages.",
+        "change_from_0221": "New crop: the notebook page is longer, so the tile shows the notebook column only."
+      },
+      {
+        "path": "screenshots/0221/tile-plan.jpg",
+        "width": 1344,
+        "height": 1344,
+        "bytes": 148532,
+        "sha256": "f4814bd892eb87878d6c2387319d59c0fe8487d82b3eea67a46b5be9f7d8f311",
+        "capture": "region 672x672 of a 1363x1150 window",
+        "shown_on": "home (Plan tile)",
+        "subject": "Calendar agenda: the next seven days and later plans.",
+        "change_from_0221": "Same framing; dates moved with the plans."
+      },
+      {
+        "path": "screenshots/0221/setup.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 197210,
+        "sha256": "e99ea69c404c71821463cbbf45580a63a799c2fd3d6967c7345e7194496af337",
+        "capture": "window 1680x1154, empty data folder",
+        "shown_on": "getting-started (vault section)",
+        "subject": "First page on a new installation: the one-page setup with step 1, the vault passphrase, and step 2, who you will talk with.",
+        "change_from_0221": "Same framing; the sidebar reads No connection chosen yet."
+      },
+      {
+        "path": "screenshots/0221/acquaint.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 178618,
+        "sha256": "d185b105a9cdc11c2e6f30eee30c15f9dc339217822c36334d79ca079d1d51dc",
+        "capture": "window 1363x936, new empty vault",
+        "shown_on": "getting-started (Or get acquainted)",
+        "subject": "A new, empty vault: Say hello when you are ready, with Get acquainted.",
+        "change_from_0221": "Same framing."
+      },
+      {
+        "path": "screenshots/0221/shelf.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 200537,
+        "sha256": "f2eadfde2c871d687a2a70491e271976cab4fa37a36837355402f65978269844",
+        "capture": "window 1363x936",
+        "shown_on": "getting-started (Add voice, documents and other tools)",
+        "subject": "The Materials shelf: Pick up where you left off as compact cards side by side, and the shelf as covers.",
+        "change_from_0221": "Pick up cards are compact; the notebook's cover sits in an older group below the fold."
+      },
+      {
+        "path": "screenshots/0221/settings-connection.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 221308,
+        "sha256": "3c477b74131ff5bc4c34242c386f0ab9374d59ab4c695fba14917e25f31f38f2",
+        "capture": "window 1363x936",
+        "shown_on": "getting-started (Change AI models)",
+        "subject": "Settings, Who PCS talks with: every connection, Claude chosen, no key saved.",
+        "change_from_0221": "Same framing."
+      },
+      {
+        "path": "screenshots/0221/local-ai.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 243927,
+        "sha256": "f7fa8f2877bc97a22a7af7995f1ef282e21c1b302c5a4ec69451f8206afe1789",
+        "capture": "window 1363x936, Local chosen but not saved",
+        "shown_on": "Local AI guide",
+        "subject": "Local on this PC: the tested Gemma model and llama.cpp CUDA runtime, Download to folder and Use existing files.",
+        "change_from_0221": "Same framing."
+      },
+      {
+        "path": "screenshots/0221/book.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 284864,
+        "sha256": "7f68f78446913b566efae98f9aae63ab2e0c2d3a99c4e98ce3148a4ad1acff3c",
+        "capture": "window 1363x936",
+        "shown_on": "Local AI guide",
+        "subject": "The long fictional document open as a book at the kept place, with the reader's tools and Make a notebook for this book.",
+        "change_from_0221": "Same framing; In your notebooks offers Make a notebook for this book."
+      },
+      {
+        "path": "screenshots/0221/backup.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 141607,
+        "sha256": "2c4fa3d0cc0125aaac4cef727c6ebf740570dc378bbfc7262497b7bac14b80ac",
+        "capture": "window 1363x936, window scrolled",
+        "shown_on": "Data and privacy guide",
+        "subject": "The Backup & restore window: Save current backup, Create protected backup, Export everything as readable files and the start of Automatic encrypted backups.",
+        "change_from_0221": "Scrolled so the new Export everything section is in frame; the window's title is above the frame."
+      },
+      {
+        "path": "screenshots/0221/materials.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 216283,
+        "sha256": "3457fad89d73bb536ed4541da3a852167edfdcc4cf4330c952447c30aaac3693",
+        "capture": "window 1363x936",
+        "shown_on": "Data and privacy guide; memory guide",
+        "subject": "The page plan document in the Materials reader, with its notebook and kept place.",
+        "change_from_0221": "Same framing; Show shelf tools."
+      },
+      {
+        "path": "screenshots/0221/calendar.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 236679,
+        "sha256": "8e71439d349f3ba1330b36b8909fc423409a1082be788e0c844864cb90b000fb",
+        "capture": "window 1363x936",
+        "shown_on": "Data and privacy guide",
+        "subject": "Calendar set to Private: the next seven days, five weeks with run-up lines to two goals, Monday's plans.",
+        "change_from_0221": "Same framing; the plans were moved nine days so they sit where they did, and the chosen day is now a Monday."
+      },
+      {
+        "path": "screenshots/0221/correct.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 208042,
+        "sha256": "6120873732464dd83c9ff7fab8c9a899615e375e670bb92009cb913b611e90d3",
+        "capture": "window 1363x936",
+        "shown_on": "memory guide (Inspect a memory and correct it)",
+        "subject": "Correct this memory in your own words: This was true, but has changed, new wording and its preview (not saved).",
+        "change_from_0221": "Same framing."
+      },
+      {
+        "path": "screenshots/0221/links.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 123905,
+        "sha256": "3336533cd717aa5965e1655db19e1a54350e8d67d633fbdcf25397678865e894",
+        "capture": "window 1363x936",
+        "shown_on": "memory guide (Follow how an idea developed)",
+        "subject": "Settled, links & lessons: a memory marked settled with a Came from link and its reason, and the lesson that uses it.",
+        "change_from_0221": "Same framing on the Night-sky atlas memory."
+      },
+      {
+        "path": "screenshots/0221/lessons.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 236654,
+        "sha256": "f7e6ccdd072331b5886315b07f1ba9b47ab6b3521437bee542aca5e9dd70182b",
+        "capture": "window 1363x936, reader widened",
+        "shown_on": "memory guide (lessons)",
+        "subject": "Lessons: the lesson Look slightly away with its story, takeaway and three linked memories, open for editing.",
+        "change_from_0221": "Same framing."
+      },
+      {
+        "path": "screenshots/0221/notebook.jpg",
+        "width": 2048,
+        "height": 1406,
+        "bytes": 226891,
+        "sha256": "dcb239b0e29c8c6fdb17e7cdc4c93c9a3d5fc3dd36557f16c4b1bf6e100c6ab5",
+        "capture": "window 1363x936, tools hidden, page scrolled",
+        "shown_on": "memory guide",
+        "subject": "A notebook with notes, two sources, PCS's notes on each document (none yet), a passage under Your passages, its constellation and progress.",
+        "change_from_0221": "Scrolled to show the new PCS's notes and Your passages sections."
       }
     ]
   }

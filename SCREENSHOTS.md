@@ -1,5 +1,37 @@
 # Picture and diagram provenance
 
+## December 11, 2026: pictures retaken on PCS 1.0.0
+
+Nineteen of the twenty pictures were taken again on PCS 1.0.0 and replace the December 3 files under the same names, so no page link changed. They were taken from a copy of the 1.0.0 release tree, served on this PC through the managed build launcher, with headless Microsoft Edge at the same window sizes and scale as before, then re-encoded at 2048 pixels wide where wider. There are no pixel edits. The sidebar badge reads 1.0.0.
+
+The vault is a copy of the same fictional demonstration vault as the December 3 set, with no saved keys. For these pictures its ten Calendar plans were moved nine days later by a script, so they sit the same number of days from today as before; the two reading places were kept again through the page, and one passage from the page plan was kept into the notebook with **Keep this passage**. A correction was previewed and not saved; Local was chosen in Settings and the change discarded. The setup and Get acquainted pictures come from copies of the same empty data folder and new vault as before. No conversation was started, no model or provider request was made, and no microphone, OBS capture or personal vault was used.
+
+The Read tile (`tile-read.jpg`) was not retaken: it is a crop of the book text with no part of the program that changed.
+
+| Picture | Shown on | What it shows |
+| --- | --- | --- |
+| [conversation.jpg](screenshots/0221/conversation.jpg) | home (Conversation tab, enlargement); full-size viewer on every guide | Conversation page: Pick up where you left off with a kept stopping point and next step, and the Your sky, Reading and notebooks and Today cards filled. |
+| [memories.jpg](screenshots/0221/memories.jpg) | home (Memories tab); Local AI guide | The theme Mara in the sky's reader: linked themes, what is saved about her, Where this came from open on the original words. |
+| [sky.jpg](screenshots/0221/sky.jpg) | home (Sky tab); memory guide; AI journal | The whole sky: constellations of themes, PCS's own thoughts as amber diamonds, the Watch it grow time bar with its Sound button. |
+| [line.jpg](screenshots/0221/line.jpg) | home (line band); memory guide | The line between Mara and the Pleiades: why the two are linked, a private note on the line, the two saved records and their source words. |
+| [tile-write.jpg](screenshots/0221/tile-write.jpg) | home (Write tile) | A notebook with notes, two sources, PCS's notes on each document (none yet) and a passage under Your passages. |
+| [tile-plan.jpg](screenshots/0221/tile-plan.jpg) | home (Plan tile) | Calendar agenda: the next seven days and later plans. |
+| [setup.jpg](screenshots/0221/setup.jpg) | getting-started (vault section) | First page on a new installation: the one-page setup with step 1, the vault passphrase, and step 2, who you will talk with. |
+| [acquaint.jpg](screenshots/0221/acquaint.jpg) | getting-started (Or get acquainted) | A new, empty vault: Say hello when you are ready, with Get acquainted. |
+| [shelf.jpg](screenshots/0221/shelf.jpg) | getting-started (Add voice, documents and other tools) | The Materials shelf: Pick up where you left off as compact cards side by side, and the shelf as covers. |
+| [settings-connection.jpg](screenshots/0221/settings-connection.jpg) | getting-started (Change AI models) | Settings, Who PCS talks with: every connection, Claude chosen, no key saved. |
+| [local-ai.jpg](screenshots/0221/local-ai.jpg) | Local AI guide | Local on this PC: the tested Gemma model and llama.cpp CUDA runtime, Download to folder and Use existing files. |
+| [book.jpg](screenshots/0221/book.jpg) | Local AI guide | The long fictional document open as a book at the kept place, with the reader's tools and Make a notebook for this book. |
+| [backup.jpg](screenshots/0221/backup.jpg) | Data and privacy guide | The Backup & restore window: Save current backup, Create protected backup, Export everything as readable files and the start of Automatic encrypted backups. |
+| [materials.jpg](screenshots/0221/materials.jpg) | Data and privacy guide; memory guide | The page plan document in the Materials reader, with its notebook and kept place. |
+| [calendar.jpg](screenshots/0221/calendar.jpg) | Data and privacy guide | Calendar set to Private: the next seven days, five weeks with run-up lines to two goals, Monday's plans. |
+| [correct.jpg](screenshots/0221/correct.jpg) | memory guide (Inspect a memory and correct it) | Correct this memory in your own words: This was true, but has changed, new wording and its preview (not saved). |
+| [links.jpg](screenshots/0221/links.jpg) | memory guide (Follow how an idea developed) | Settled, links & lessons: a memory marked settled with a Came from link and its reason, and the lesson that uses it. |
+| [lessons.jpg](screenshots/0221/lessons.jpg) | memory guide (lessons) | Lessons: the lesson Look slightly away with its story, takeaway and three linked memories, open for editing. |
+| [notebook.jpg](screenshots/0221/notebook.jpg) | memory guide | A notebook with notes, two sources, PCS's notes on each document (none yet), a passage under Your passages, its constellation and progress. |
+
+---
+
 ## December 3, 2026: picture set for PCS 0.9.221
 
 Twenty captures of the published PCS 0.9.221 interface, one subject per place on the site. Each one is framed for the size it is shown at: the three square tiles on the home page and the Sky picture are regions of the window, the rest are whole windows. They were taken from a copy of the 0.9.221 release tree, served on this PC through the managed build launcher, with headless Microsoft Edge at scale 2 (1.62 for the 1680-wide windows), then re-encoded at 2048 pixels wide where wider. There are no pixel edits.

@@ -37,5 +37,32 @@
       "steps": 5,
       "errors": []
     }
-  ]
+  ],
+  "update_100": {
+    "prepared_utc": "2026-12-11T10:55:33.292287+00:00",
+    "baseline_commit": "f49d6d67faec73f918d9e29eef832d77aee6f0da",
+    "publication_performed": false,
+    "scope": "Guides checked against PCS 1.0.0, nineteen pictures retaken on PCS 1.0.0, alt text and captions, records. The sky demo's own data and code are unchanged (cache tag only).",
+    "checks": {
+      "pages_loaded": [
+        "index.html",
+        "getting-started.html",
+        "memory-control.html",
+        "local-ai.html",
+        "data-and-privacy.html",
+        "ai-journal.html",
+        "continuity-map.html"
+      ],
+      "console_errors": 0,
+      "missing_files": 0,
+      "broken_images": 0,
+      "internal_links_checked": 625,
+      "internal_links_broken": 0,
+      "sky_demo": "frame loads, sky canvas drawn, reader lists 140 memories, no console errors",
+      "mobile_width": "memory-control.html at 375 px: no sideways scrolling, pictures fit (311 px)",
+      "offline_latest_release": "requests to api.github.com failed on purpose: the line reads 'The latest PCS for Windows x64', download links stay on releases/latest, the only console error is the failed request",
+      "server": "python http.server on 127.0.0.1; only 404 was the browser's automatic /favicon.ico (pages declare their own icon)"
+    },
+    "browser": "Claude Browser pane (Chromium) at desktop and 375 px; headless Microsoft Edge for the offline check"
+  }
 }

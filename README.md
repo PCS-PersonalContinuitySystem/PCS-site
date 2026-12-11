@@ -20,8 +20,8 @@ The source of the **[PCS website](https://pcs-personalcontinuitysystem.github.io
 
 - A buildless static site. GitHub Pages serves the repository root, and browsing makes no external font, analytics or AI request.
 - The look is the Star Atlas design in [DESIGN.md](DESIGN.md). Shared styles and behaviour are in `assets/atlas.css` and `assets/atlas.js`; the guides add `assets/atlas-guides.css`, and the home page story band uses `assets/story.css`. Albert Sans and its licence are in `assets/fonts/`.
-- Screenshots are real PCS 0.9.221 screens (`screenshots/0221/`) with fictional, key-free vaults, never live AI results; the home page tiles and the Sky picture are regions of the window. How each was made is in [SCREENSHOTS.md](SCREENSHOTS.md). The share preview, `assets/social-preview-0221.png`, uses the real PCS logo.
-- The guides' text describes the current PCS pages (it was rewritten after the 0.9.221 pictures were taken); their pictures show 0.9.221.
+- Screenshots are real PCS 1.0.0 screens (`screenshots/0221/`, a folder name kept so no link changed) with fictional, key-free vaults, never live AI results; the home page tiles and the Sky picture are regions of the window. How each was made is in [SCREENSHOTS.md](SCREENSHOTS.md). The share preview, `assets/social-preview-0221.png`, uses the real PCS logo.
+- The guides' text and pictures describe PCS 1.0.0; the Read tile is the one picture kept from 0.9.221, and nothing in it changed.
 - The sky demo runs the unmodified PCS 0.9.224 sky, reader and sound (`assets/sky-0223/app/`, GPL-3.0-only, notice and licence beside it) in a frame. A small script, `assets/sky-0223/demo-shim.js`, answers its requests from `assets/sky-0223/data/sky-demo.json`, recorded with PCS 0.9.223 (the code behind those answers is unchanged in 0.9.224) from an invented vault. It makes no AI request and reads no vault; the only thing it keeps on the visitor's browser is the Sound on/off choice. The 0.9.221 demo files in `assets/sky-0221/` and `assets/sky-demo-0221.css`, and the earlier 0.9.180 demo files in `assets/map-0180/` and `assets/map-demo-0180.css`, are no longer linked.
 
 ## Keep the wording honest

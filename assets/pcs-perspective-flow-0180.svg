@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" style="display:block;width:100%;height:auto;max-width:1600px" role="img" aria-labelledby="title desc">
   <title id="title">PCS Perspective: room for a thought of its own</title>
-  <desc id="desc">When PCS Perspective and independent interests are enabled, an eligible active conversation with saving permission lets PCS explore a question using the selected Preparation model. A reflection may be saved separately from your memories without being shared. A finished thought can join an ordinary reply, at most four times an hour, spoken when reply voice is enabled. Enabled microphone input stays on during background thinking, including an invitation to think it over. Focused microphone-off pauses are a separate mode. An unprompted Perspective step waits for a running memory job, and automatic memory formation waits for a running Perspective step; a pause to think that you ask for is not held back. Authored for PCS 0.9.180.</desc>
+  <desc id="desc">When PCS Perspective and independent interests are enabled, an eligible active conversation with saving permission lets PCS explore a question using the selected Preparation model. A reflection may be saved separately from your memories without being shared. A finished thought can join an ordinary reply, at most four times an hour, spoken when reply voice is enabled. Enabled microphone input stays on during background thinking, including an invitation to think it over. Focused microphone-off pauses are a separate mode. An unprompted Perspective step waits for a running memory job, and automatic memory formation waits for a running Perspective step; a pause to think that you ask for is not held back.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L10 6L1 11" fill="none" stroke="#bfd29f" stroke-width="2"/></marker>
   </defs>
@@ -14,7 +14,7 @@
     .line{fill:none;stroke:#bfd29f;stroke-width:2;marker-end:url(#arrow)}
   </style>
   <rect width="1600" height="1000" fill="#101920"/>
-  <text x="48" y="58" class="label">OPTIONAL PCS PERSPECTIVE · PCS 0.9.180</text>
+  <text x="48" y="58" class="label">OPTIONAL PCS PERSPECTIVE</text>
   <text x="48" y="132" font-size="56" font-weight="600">Room for a thought of its own.</text>
   <text x="48" y="182" class="body">Independent interests can lead to a reflection — and, sometimes, something to share.</text>
 

@@ -105,3 +105,8 @@ Plain-language copy for non-technical readers. Visible focus, keyboard-operable 
 - The four guides (getting-started, memory-control, local-ai, data-and-privacy) were rewritten in December 2026 for the current pages: one-page setup, the Continuity sky, the Materials shelf, the new Calendar, six Settings rooms, and one memory setting (Let memories come to mind on their own) that is on by default.
 - The Map demo runs the PCS 0.9.221 sky (updated December 3, 2026); the home page's Map band says so. Diagrams keep their 0.9.180 versions.
 - New share preview `assets/social-preview-0221.png` with the real PCS logo and the full name; the header and footer logo was already the real one and is unchanged.
+
+## 1.0.0 website update
+
+- The guides were checked against PCS 1.0.0 and corrected (see GUIDES-CHECK in the work folder); no page names a version as current, apart from the sky demo page, the minimum-version list and the archived Linux and macOS builds.
+- Nineteen app pictures were retaken on PCS 1.0.0 with the same fictional, key-free vault and the same file names (see SCREENSHOTS.md); the Read tile is unchanged.
