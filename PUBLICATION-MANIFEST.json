@@ -1,6 +1,6 @@
 {
   "application_version": "1.0.0",
-  "prepared_utc": "2026-12-11T10:55:33.292287+00:00",
+  "prepared_utc": "2026-12-11T11:49:39.240281+00:00",
   "baseline_commit": "f49d6d67faec73f918d9e29eef832d77aee6f0da",
   "publication_performed": false,
   "scope": "Complete site after the 2026-12-11 update for PCS 1.0.0: guides checked against 1.0.0, nineteen pictures retaken under their old names, alt text and captions, cache tag, diagrams without version lines, records.",
@@ -42,8 +42,8 @@
     },
     {
       "path": "WEBSITE-CHECKS.json",
-      "bytes": 2713,
-      "sha256": "7ab75ac06754e990825cc518f8c3a15882406b609a81502b48a483703587296e"
+      "bytes": 3052,
+      "sha256": "9eb9424d8557883e400690ea66f796f62fe84cd0333d43277ecb64b0e5785bbc"
     },
     {
       "path": "ai-journal.html",
@@ -352,8 +352,8 @@
     },
     {
       "path": "assets/sky-demo-0223.css",
-      "bytes": 3292,
-      "sha256": "eacbe5469ded94e5743b28f657bb1b85f4ebd5d1e3a5e8fdf77b6648158e0f11"
+      "bytes": 3642,
+      "sha256": "e9e6454e86906da1a9b778fb5255903827f1719321b25b78e6354646ea8c8ea5"
     },
     {
       "path": "assets/social-preview-0221.png",
@@ -377,8 +377,8 @@
     },
     {
       "path": "continuity-map.html",
-      "bytes": 127944,
-      "sha256": "7c7de0cb5dc60134b736a6210ced5d8767e96a6a36ca4d47fd9cfb809379c8aa"
+      "bytes": 127995,
+      "sha256": "958a5e6563b6a35b0f28038d26f794c185372840c1c6d558d42a25f17e3718cc"
     },
     {
       "path": "data-and-privacy.html",
